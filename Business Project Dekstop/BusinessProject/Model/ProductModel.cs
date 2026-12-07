@@ -1,0 +1,38 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace BusinessProject.Model
+{
+    public class ProductModel
+    {
+        public string ProductId;
+        public string ProductName;
+        public decimal Price;
+        public int Quantity;
+        public ProductModel() { }
+        public ProductModel(string productId, string productName, decimal productPrice, int productQuantity)
+        {
+            ProductId = productId;
+            ProductName = productName;
+            Price = productPrice;
+            Quantity = productQuantity;
+        }
+        public override string ToString()
+        {
+            return ProductId + ProductName + Price.ToString() + Quantity.ToString();
+        }
+        public string CategoryName()
+        {
+            return "";
+        }
+        public decimal CalculateDiscount()
+        {
+            return 0;
+        }
+        public decimal FinalPrice()
+        {
+            return Price - CalculateDiscount();
+        }
+    }
+}

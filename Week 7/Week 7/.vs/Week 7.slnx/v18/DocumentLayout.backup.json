@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A0D4308-B929-4952-B495-5E6EAF3E7902}|Week 7.csproj|c:\\bscs_2nd_semester\\oop programming\\week 7\\week 7\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A0D4308-B929-4952-B495-5E6EAF3E7902}|Week 7.csproj|solutionrelative:userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A0D4308-B929-4952-B495-5E6EAF3E7902}|Week 7.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 7\\userui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A0D4308-B929-4952-B495-5E6EAF3E7902}|Week 7.csproj|solutionrelative:userui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A0D4308-B929-4952-B495-5E6EAF3E7902}|Week 7.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 7\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A0D4308-B929-4952-B495-5E6EAF3E7902}|Week 7.csproj|solutionrelative:userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A0D4308-B929-4952-B495-5E6EAF3E7902}|Week 7.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A0D4308-B929-4952-B495-5E6EAF3E7902}|Week 7.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A0D4308-B929-4952-B495-5E6EAF3E7902}|Week 7.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 7\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A0D4308-B929-4952-B495-5E6EAF3E7902}|Week 7.csproj|solutionrelative:usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 7\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 7\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T10:23:15.883Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserUI.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 7\\UserUI.cs",
+              "RelativeDocumentMoniker": "UserUI.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 7\\UserUI.cs",
+              "RelativeToolTip": "UserUI.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAqwCEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T10:29:08.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 7\\UserService.cs",
+              "RelativeDocumentMoniker": "UserService.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 7\\UserService.cs",
+              "RelativeToolTip": "UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T10:28:58.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 7\\UserRepo.cs",
+              "RelativeDocumentMoniker": "UserRepo.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 7\\UserRepo.cs",
+              "RelativeToolTip": "UserRepo.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T10:28:38.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 7\\UserModel.cs",
+              "RelativeDocumentMoniker": "UserModel.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 7\\UserModel.cs",
+              "RelativeToolTip": "UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T10:28:24.803Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

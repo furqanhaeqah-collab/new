@@ -13,13 +13,12 @@ namespace Week3
     {
         static void Main(string[] args)
         {
-            ////----------------Task 1-----------------
-            //Task1 s1 = new Task1();
-            //s1.Name = "Haeqah";
-            //Task1 s2 = new Task1(s1);
-            //Console.WriteLine(s1.Name);
-            //Console.WriteLine(s2.Name);
-
+            //----------------Task 1-----------------
+            Task1 s1 = new Task1();
+            s1.Name = "Haeqah";
+            Task1 s2 = new Task1(s1);
+            Console.WriteLine(s1.Name);
+            Console.WriteLine(s2.Name);
             //// Part 2
 
             //List<int> slist = new List<int>() { 1, 2, 3, 4, 5, 6, 7, 8, 9 };

@@ -3,24 +3,64 @@
   "WorkspaceRootPath": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|c:\\bscs_2nd_semester\\oop programming\\buissness project\\buissness application\\model\\customermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\ui\\productui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:ui\\productui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|c:\\bscs_2nd_semester\\oop programming\\buissness project\\buissness application\\repositries\\feedbackrepositries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:repositries\\feedbackrepositries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|c:\\bscs_2nd_semester\\oop programming\\buissness project\\buissness application\\service\\feedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:service\\feedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\model\\feedbackmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:model\\feedbackmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|c:\\bscs_2nd_semester\\oop programming\\buissness project\\buissness application\\ui\\feedbackui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:ui\\feedbackui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\ui\\userui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:ui\\userui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|c:\\bscs_2nd_semester\\oop programming\\buissness project\\buissness application\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|c:\\bscs_2nd_semester\\oop programming\\buissness project\\buissness application\\repositries\\productrepositries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:repositries\\productrepositries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\model\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:model\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\model\\customermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:model\\customermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|c:\\bscs_2nd_semester\\oop programming\\buissness project\\buissness application\\ui\\customerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:ui\\customerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|c:\\bscs_2nd_semester\\oop programming\\buissness project\\buissness application\\service\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:service\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|c:\\bscs_2nd_semester\\oop programming\\buissness project\\buissness application\\repositries\\customerrepositries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:repositries\\customerrepositries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\model\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:model\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\repositries\\customerrepositries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:repositries\\customerrepositries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\ui\\customerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{978DBA36-C218-40C9-BCE6-0FFC167419CB}|Buissness Application.csproj|solutionrelative:ui\\customerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,73 +70,196 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 12,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAKwAAAAAAAAAAAAgwMQAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-19T17:09:23.064Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CustomerUI.cs",
-              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\UI\\CustomerUI.cs",
-              "RelativeDocumentMoniker": "UI\\CustomerUI.cs",
-              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\UI\\CustomerUI.cs",
-              "RelativeToolTip": "UI\\CustomerUI.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-01T07:17:54.9Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "CustomerService.cs",
-              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Service\\CustomerService.cs",
-              "RelativeDocumentMoniker": "Service\\CustomerService.cs",
-              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Service\\CustomerService.cs",
-              "RelativeToolTip": "Service\\CustomerService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "FeedbackRepositries.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Repositries\\FeedbackRepositries.cs",
+              "RelativeDocumentMoniker": "Repositries\\FeedbackRepositries.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Repositries\\FeedbackRepositries.cs",
+              "RelativeToolTip": "Repositries\\FeedbackRepositries.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-01T07:17:50.394Z",
+              "WhenOpened": "2026-12-04T19:50:42.227Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "CustomerRepositries.cs",
-              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Repositries\\CustomerRepositries.cs",
-              "RelativeDocumentMoniker": "Repositries\\CustomerRepositries.cs",
-              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Repositries\\CustomerRepositries.cs",
-              "RelativeToolTip": "Repositries\\CustomerRepositries.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "FeedbackService.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Service\\FeedbackService.cs",
+              "RelativeDocumentMoniker": "Service\\FeedbackService.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Service\\FeedbackService.cs",
+              "RelativeToolTip": "Service\\FeedbackService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAACAAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-01T07:17:31.569Z",
+              "WhenOpened": "2026-12-04T19:50:21.595Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
+              "Title": "FeedbackUI.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\UI\\FeedbackUI.cs",
+              "RelativeDocumentMoniker": "UI\\FeedbackUI.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\UI\\FeedbackUI.cs",
+              "RelativeToolTip": "UI\\FeedbackUI.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAEMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T19:48:07.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Service\\UserService.cs",
+              "RelativeDocumentMoniker": "Service\\UserService.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Service\\UserService.cs",
+              "RelativeToolTip": "Service\\UserService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T18:42:16.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductRepositries.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Repositries\\ProductRepositries.cs",
+              "RelativeDocumentMoniker": "Repositries\\ProductRepositries.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Repositries\\ProductRepositries.cs",
+              "RelativeToolTip": "Repositries\\ProductRepositries.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T13:35:24.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FeedbackModel.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Model\\FeedbackModel.cs",
+              "RelativeDocumentMoniker": "Model\\FeedbackModel.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Model\\FeedbackModel.cs",
+              "RelativeToolTip": "Model\\FeedbackModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T13:23:14.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Model\\UserModel.cs",
+              "RelativeDocumentMoniker": "Model\\UserModel.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Model\\UserModel.cs",
+              "RelativeToolTip": "Model\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T13:21:34.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductModel.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Model\\ProductModel.cs",
+              "RelativeDocumentMoniker": "Model\\ProductModel.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Model\\ProductModel.cs",
+              "RelativeToolTip": "Model\\ProductModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T13:18:16.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "CustomerModel.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Model\\CustomerModel.cs",
               "RelativeDocumentMoniker": "Model\\CustomerModel.cs",
               "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Model\\CustomerModel.cs",
               "RelativeToolTip": "Model\\CustomerModel.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-01T07:17:29.556Z",
+              "WhenOpened": "2026-11-10T15:31:11.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CustomerRepositries.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Repositries\\CustomerRepositries.cs",
+              "RelativeDocumentMoniker": "Repositries\\CustomerRepositries.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Repositries\\CustomerRepositries.cs",
+              "RelativeToolTip": "Repositries\\CustomerRepositries.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAACXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T06:29:33.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserUI.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\UI\\UserUI.cs",
+              "RelativeDocumentMoniker": "UI\\UserUI.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\UI\\UserUI.cs",
+              "RelativeToolTip": "UI\\UserUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T11:51:21.565Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CustomerUI.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\UI\\CustomerUI.cs",
+              "RelativeDocumentMoniker": "UI\\CustomerUI.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\UI\\CustomerUI.cs",
+              "RelativeToolTip": "UI\\CustomerUI.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwC0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T11:48:48.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductUI.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\UI\\ProductUI.cs",
+              "RelativeDocumentMoniker": "UI\\ProductUI.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\UI\\ProductUI.cs",
+              "RelativeToolTip": "UI\\ProductUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T11:24:49.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Service\\ProductService.cs",
+              "RelativeDocumentMoniker": "Service\\ProductService.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Service\\ProductService.cs",
+              "RelativeToolTip": "Service\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T16:22:12.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Buissness Application\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcBAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-19T17:09:23.064Z"
             }
           ]
         }

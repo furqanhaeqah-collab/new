@@ -61,6 +61,15 @@ namespace HomeTask1
             }
             return word;
         }
+        public List<Product> example(List<Product> productlist, string name) 
+        {
+            if(name != "")
+            {
+                List<Product> filteredList = new List<Product>();
+                return filteredList = productlist.FindAll(p => p.product_name.ToLower().Contains(name.ToLower()));
+            }
+            return productlist;
+        }
         public void buyProduct(Product product, List<Product> productlist, Customer customer, List<Customer>customerlist)
         {
             // Code for Bying
@@ -219,6 +228,7 @@ namespace HomeTask1
             }
             productfile.Close();
         }
+
         public void FeedbackToFile(string product_code, string product_feedback, string product_rating)
         {
             string path = "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 1\\FeedbackRecord.txt";

@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Mids Prep\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1A9AA9-DDD5-4A0B-A015-54A1C5420AB8}|Mids Prep.csproj|c:\\bscs_2nd_semester\\oop programming\\buissness project\\mids prep\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1A9AA9-DDD5-4A0B-A015-54A1C5420AB8}|Mids Prep.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1A9AA9-DDD5-4A0B-A015-54A1C5420AB8}|Mids Prep.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Mids Prep\\week 3 below.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1A9AA9-DDD5-4A0B-A015-54A1C5420AB8}|Mids Prep.csproj|solutionrelative:week 3 below.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Week 3 below.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Mids Prep\\Week 3 below.cs",
+              "RelativeDocumentMoniker": "Week 3 below.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Mids Prep\\Week 3 below.cs",
+              "RelativeToolTip": "Week 3 below.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T07:20:56.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Mids Prep\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Buissness Project\\Mids Prep\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T07:19:56.061Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

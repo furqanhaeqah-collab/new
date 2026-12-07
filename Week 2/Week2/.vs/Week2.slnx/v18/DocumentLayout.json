@@ -3,15 +3,35 @@
   "WorkspaceRootPath": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|c:\\bscs_2nd_semester\\oop programming\\week 2\\week2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|c:\\bscs_2nd_semester\\oop programming\\week 2\\week2\\lab2task1book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|c:\\bscs_2nd_semester\\oop programming\\week 2\\week2\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|solutionrelative:medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|c:\\bscs_2nd_semester\\oop programming\\week 2\\week2\\lab2task6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|solutionrelative:lab2task6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\lab2task5movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|solutionrelative:lab2task5movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|c:\\bscs_2nd_semester\\oop programming\\week 2\\week2\\lab2task4car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|solutionrelative:lab2task4car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\lab2task1book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|solutionrelative:lab2task1book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|c:\\bscs_2nd_semester\\oop programming\\week 2\\week2\\lab1task8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\lab1task4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|solutionrelative:lab1task4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\lab1task8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|solutionrelative:lab1task8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -19,24 +39,16 @@
       "RelativeMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|solutionrelative:lab1task5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|c:\\bscs_2nd_semester\\oop programming\\week 2\\week2\\lab1task4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|solutionrelative:lab1task4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|c:\\bscs_2nd_semester\\oop programming\\week 2\\week2\\lab1task3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\lab1task3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|solutionrelative:lab1task3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|c:\\bscs_2nd_semester\\oop programming\\week 2\\week2\\lab1task2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\lab1task2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|solutionrelative:lab1task2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|c:\\bscs_2nd_semester\\oop programming\\week 2\\week2\\lab1task1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\lab1task1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|solutionrelative:lab1task1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\lab2task5movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|solutionrelative:lab2task5movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{906D6F6B-90B6-4C30-9AE7-AC9248084C44}|Week2.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\lab2task3product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -60,7 +72,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAFwAAAAAAAAAAAAAAFACAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEkCAAAAAAAAAAAAAJEAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-03T19:27:36.378Z",
               "IsPinned": true,
@@ -69,32 +81,71 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Medicine.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Medicine.cs",
+              "RelativeDocumentMoniker": "Medicine.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Medicine.cs",
+              "RelativeToolTip": "Medicine.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T15:48:15.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lab2Task6.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab2Task6.cs",
+              "RelativeDocumentMoniker": "Lab2Task6.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab2Task6.cs",
+              "RelativeToolTip": "Lab2Task6.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T15:48:12.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Lab2Task4Car.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab2Task4Car.cs",
+              "RelativeDocumentMoniker": "Lab2Task4Car.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab2Task4Car.cs",
+              "RelativeToolTip": "Lab2Task4Car.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T15:48:01.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Lab2Task1Book.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab2Task1Book.cs",
               "RelativeDocumentMoniker": "Lab2Task1Book.cs",
               "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab2Task1Book.cs",
               "RelativeToolTip": "Lab2Task1Book.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-20T10:06:58.064Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "Lab1Task4.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab1Task4.cs",
               "RelativeDocumentMoniker": "Lab1Task4.cs",
               "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab1Task4.cs",
               "RelativeToolTip": "Lab1Task4.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-20T10:06:38.341Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "Lab1Task3.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab1Task3.cs",
               "RelativeDocumentMoniker": "Lab1Task3.cs",
@@ -102,12 +153,11 @@
               "RelativeToolTip": "Lab1Task3.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-20T10:06:36.495Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-20T10:06:36.495Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "Lab1Task2.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab1Task2.cs",
               "RelativeDocumentMoniker": "Lab1Task2.cs",
@@ -115,12 +165,11 @@
               "RelativeToolTip": "Lab1Task2.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-20T10:06:33.342Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-20T10:06:33.342Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "Lab1Task1.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab1Task1.cs",
               "RelativeDocumentMoniker": "Lab1Task1.cs",
@@ -128,12 +177,11 @@
               "RelativeToolTip": "Lab1Task1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-20T10:06:29.296Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-20T10:06:29.296Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "Lab1Task8.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab1Task8.cs",
               "RelativeDocumentMoniker": "Lab1Task8.cs",
@@ -141,12 +189,11 @@
               "RelativeToolTip": "Lab1Task8.cs",
               "ViewState": "AgIAAB4AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-05T16:49:23.265Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-05T16:49:23.265Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "Lab1Task5.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab1Task5.cs",
               "RelativeDocumentMoniker": "Lab1Task5.cs",
@@ -154,12 +201,11 @@
               "RelativeToolTip": "Lab1Task5.cs",
               "ViewState": "AgIAABMAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-05T16:41:23.075Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-05T16:41:23.075Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "Lab2Task3Product.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab2Task3Product.cs",
               "RelativeDocumentMoniker": "Lab2Task3Product.cs",
@@ -171,15 +217,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 3,
               "Title": "Lab2Task5Movie.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab2Task5Movie.cs",
               "RelativeDocumentMoniker": "Lab2Task5Movie.cs",
               "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 2\\Week2\\Lab2Task5Movie.cs",
               "RelativeToolTip": "Lab2Task5Movie.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-05T16:41:28.98Z"
+              "WhenOpened": "2026-10-05T16:41:28.98Z",
+              "EditorCaption": ""
             }
           ]
         }

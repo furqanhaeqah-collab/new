@@ -1,0 +1,7 @@
+C:\BSCS_2nd_Semester\OOP Programming\Buissness Project\Mids Prep\bin\Debug\Mids Prep.exe.config
+C:\BSCS_2nd_Semester\OOP Programming\Buissness Project\Mids Prep\bin\Debug\Mids Prep.exe
+C:\BSCS_2nd_Semester\OOP Programming\Buissness Project\Mids Prep\bin\Debug\Mids Prep.pdb
+C:\BSCS_2nd_Semester\OOP Programming\Buissness Project\Mids Prep\obj\Debug\Mids Prep.csproj.AssemblyReference.cache
+C:\BSCS_2nd_Semester\OOP Programming\Buissness Project\Mids Prep\obj\Debug\Mids Prep.csproj.CoreCompileInputs.cache
+C:\BSCS_2nd_Semester\OOP Programming\Buissness Project\Mids Prep\obj\Debug\Mids Prep.exe
+C:\BSCS_2nd_Semester\OOP Programming\Buissness Project\Mids Prep\obj\Debug\Mids Prep.pdb

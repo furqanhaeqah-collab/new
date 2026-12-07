@@ -1,0 +1,7 @@
+C:\BSCS_2nd_Semester\OOP Programming\Week 7\Week 7\bin\Debug\Week 7.exe.config
+C:\BSCS_2nd_Semester\OOP Programming\Week 7\Week 7\bin\Debug\Week 7.exe
+C:\BSCS_2nd_Semester\OOP Programming\Week 7\Week 7\bin\Debug\Week 7.pdb
+C:\BSCS_2nd_Semester\OOP Programming\Week 7\Week 7\obj\Debug\Week 7.csproj.AssemblyReference.cache
+C:\BSCS_2nd_Semester\OOP Programming\Week 7\Week 7\obj\Debug\Week 7.csproj.CoreCompileInputs.cache
+C:\BSCS_2nd_Semester\OOP Programming\Week 7\Week 7\obj\Debug\Week 7.exe
+C:\BSCS_2nd_Semester\OOP Programming\Week 7\Week 7\obj\Debug\Week 7.pdb

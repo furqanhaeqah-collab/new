@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE689927-CF28-4B4A-A9B4-63CB2F058B9D}|Week 8.csproj|c:\\bscs_2nd_semester\\oop programming\\week 7\\week 8\\task2\\deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE689927-CF28-4B4A-A9B4-63CB2F058B9D}|Week 8.csproj|solutionrelative:task2\\deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE689927-CF28-4B4A-A9B4-63CB2F058B9D}|Week 8.csproj|c:\\bscs_2nd_semester\\oop programming\\week 7\\week 8\\task2\\hand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE689927-CF28-4B4A-A9B4-63CB2F058B9D}|Week 8.csproj|solutionrelative:task2\\hand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE689927-CF28-4B4A-A9B4-63CB2F058B9D}|Week 8.csproj|c:\\bscs_2nd_semester\\oop programming\\week 7\\week 8\\task2\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE689927-CF28-4B4A-A9B4-63CB2F058B9D}|Week 8.csproj|solutionrelative:task2\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE689927-CF28-4B4A-A9B4-63CB2F058B9D}|Week 8.csproj|c:\\bscs_2nd_semester\\oop programming\\week 7\\week 8\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE689927-CF28-4B4A-A9B4-63CB2F058B9D}|Week 8.csproj|solutionrelative:staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE689927-CF28-4B4A-A9B4-63CB2F058B9D}|Week 8.csproj|c:\\bscs_2nd_semester\\oop programming\\week 7\\week 8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE689927-CF28-4B4A-A9B4-63CB2F058B9D}|Week 8.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE689927-CF28-4B4A-A9B4-63CB2F058B9D}|Week 8.csproj|c:\\bscs_2nd_semester\\oop programming\\week 7\\week 8\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE689927-CF28-4B4A-A9B4-63CB2F058B9D}|Week 8.csproj|solutionrelative:student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE689927-CF28-4B4A-A9B4-63CB2F058B9D}|Week 8.csproj|c:\\bscs_2nd_semester\\oop programming\\week 7\\week 8\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE689927-CF28-4B4A-A9B4-63CB2F058B9D}|Week 8.csproj|solutionrelative:person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Hand.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 8\\Task2\\Hand.cs",
+              "RelativeDocumentMoniker": "Task2\\Hand.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 8\\Task2\\Hand.cs",
+              "RelativeToolTip": "Task2\\Hand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T11:57:53.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Deck.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 8\\Task2\\Deck.cs",
+              "RelativeDocumentMoniker": "Task2\\Deck.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 8\\Task2\\Deck.cs",
+              "RelativeToolTip": "Task2\\Deck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T11:57:35.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 8\\Task2\\Card.cs",
+              "RelativeDocumentMoniker": "Task2\\Card.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 8\\Task2\\Card.cs",
+              "RelativeToolTip": "Task2\\Card.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAkwF8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T11:57:25.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 8\\Person.cs",
+              "RelativeDocumentMoniker": "Person.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 8\\Person.cs",
+              "RelativeToolTip": "Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T11:33:42.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 8\\Staff.cs",
+              "RelativeDocumentMoniker": "Staff.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 8\\Staff.cs",
+              "RelativeToolTip": "Staff.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T11:34:02.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 8\\Student.cs",
+              "RelativeDocumentMoniker": "Student.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 8\\Student.cs",
+              "RelativeToolTip": "Student.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T11:33:53.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 8\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 7\\Week 8\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T11:32:59.161Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
