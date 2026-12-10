@@ -43,7 +43,7 @@ namespace BusinessProject.Forms
                 if (Role != null)
                 {
                     MessageBox.Show("Login Successful! Welcome.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                    if (Role == "Admin")
+                    if (Role == "ADMIN")
                     {
                         AdminDashboardForm adminForm = new AdminDashboardForm();
                         adminForm.Show();

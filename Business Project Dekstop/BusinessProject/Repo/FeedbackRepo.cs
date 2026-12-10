@@ -1,7 +1,7 @@
 ﻿using BusinessProject.Model;
 using System;
 using System.Collections.Generic;
-using System.Data.SqlClient;
+using Microsoft.Data.SqlClient;
 using System.Text;
 
 namespace BusinessProject.Repo
@@ -13,11 +13,11 @@ namespace BusinessProject.Repo
         {
             using (SqlConnection sql = new SqlConnection(DbConnection))
             {
-                string query = "INSERT INTO Feedback (Rating, FeedbackText, CustomerName) VALUES (@Rating, @FeedbackText, @CustomerName)";
+                string query = "INSERT INTO Feedback (rating, feedback, name) VALUES (@rating, @feedback, @name)";
                 SqlCommand cmd = new SqlCommand(query, sql);
-                cmd.Parameters.AddWithValue("@Rating", order.rating);
-                cmd.Parameters.AddWithValue("@FeedbackText", order.feedback);
-                cmd.Parameters.AddWithValue("@CustomerName", order.name);
+                cmd.Parameters.AddWithValue("@rating", order.rating);
+                cmd.Parameters.AddWithValue("@feedback", order.feedback);
+                cmd.Parameters.AddWithValue("@name", order.name);
                 sql.Open();
                 int row_affected = cmd.ExecuteNonQuery();
                 if (row_affected > 0)
@@ -31,9 +31,9 @@ namespace BusinessProject.Repo
         {
             using (SqlConnection sql = new SqlConnection(DbConnection))
             {
-                string query = "DELETE FROM Feedback WHERE CustomerName=@CustomerName";
+                string query = "DELETE FROM Feedback WHERE name=@name";
                 SqlCommand cmd = new SqlCommand(query, sql);
-                cmd.Parameters.AddWithValue("@CustomerName", name);
+                cmd.Parameters.AddWithValue("@name", name);
                 sql.Open();
                 int row_affected = cmd.ExecuteNonQuery();
                 if (row_affected > 0)
@@ -47,18 +47,18 @@ namespace BusinessProject.Repo
         {
             using (SqlConnection sql = new SqlConnection(DbConnection))
             {
-                string query = "SELECT * FROM Feedback WHERE CustomerName=@CustomerName";
+                string query = "SELECT * FROM Feedback WHERE name=@name";
                 SqlCommand cmd = new SqlCommand(query, sql);
-                cmd.Parameters.AddWithValue("@CustomerName", name);
+                cmd.Parameters.AddWithValue("@name", name);
                 sql.Open();
                 SqlDataReader reader = cmd.ExecuteReader();
                 if (reader.Read())
                 {
                     FeedbackModel feedback = new FeedbackModel
                     {
-                        rating = Convert.ToSingle(reader["Rating"]),
-                        feedback = reader["FeedbackText"].ToString(),
-                        name = reader["CustomerName"].ToString()
+                        rating = Convert.ToSingle(reader["rating"]),
+                        feedback = reader["feedback"].ToString(),
+                        name = reader["name"].ToString()
                     };
                     return feedback;
                 }
@@ -78,9 +78,9 @@ namespace BusinessProject.Repo
                 {
                     FeedbackModel feedback = new FeedbackModel
                     {
-                        rating = Convert.ToSingle(reader["Rating"]),
-                        feedback = reader["FeedbackText"].ToString(),
-                        name = reader["CustomerName"].ToString()
+                        rating = Convert.ToSingle(reader["rating"]),
+                        feedback = reader["feedback"].ToString(),
+                        name = reader["name"].ToString()
                     };
                     feedbackList.Add(feedback);
                 }

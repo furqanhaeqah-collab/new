@@ -42,6 +42,7 @@
             Karat = new DataGridViewTextBoxColumn();
             label2 = new Label();
             btnSearchProduct = new Button();
+            btnBack = new Button();
             ((System.ComponentModel.ISupportInitialize)dgvProducts).BeginInit();
             SuspendLayout();
             // 
@@ -85,6 +86,7 @@
             // 
             // ProductId
             // 
+            ProductId.DataPropertyName = "ProductId";
             ProductId.HeaderText = "Id";
             ProductId.MinimumWidth = 8;
             ProductId.Name = "ProductId";
@@ -92,6 +94,7 @@
             // 
             // ProductName
             // 
+            ProductName.DataPropertyName = "ProductName";
             ProductName.HeaderText = "Name";
             ProductName.MinimumWidth = 8;
             ProductName.Name = "ProductName";
@@ -99,6 +102,7 @@
             // 
             // Price
             // 
+            Price.DataPropertyName = "Price";
             Price.HeaderText = "Price";
             Price.MinimumWidth = 8;
             Price.Name = "Price";
@@ -106,6 +110,7 @@
             // 
             // Quantity
             // 
+            Quantity.DataPropertyName = "Quantity";
             Quantity.HeaderText = "Quantity";
             Quantity.MinimumWidth = 8;
             Quantity.Name = "Quantity";
@@ -113,6 +118,7 @@
             // 
             // ProductType
             // 
+            ProductType.DataPropertyName = "ProductType";
             ProductType.HeaderText = "Category";
             ProductType.MinimumWidth = 8;
             ProductType.Name = "ProductType";
@@ -120,6 +126,7 @@
             // 
             // Size
             // 
+            Size.DataPropertyName = "Size";
             Size.HeaderText = "Size";
             Size.MinimumWidth = 8;
             Size.Name = "Size";
@@ -127,6 +134,7 @@
             // 
             // Material
             // 
+            Material.DataPropertyName = "Material";
             Material.HeaderText = "Material";
             Material.MinimumWidth = 8;
             Material.Name = "Material";
@@ -134,6 +142,7 @@
             // 
             // Karat
             // 
+            Karat.DataPropertyName = "Karat";
             Karat.HeaderText = "Karat";
             Karat.MinimumWidth = 8;
             Karat.Name = "Karat";
@@ -158,11 +167,22 @@
             btnSearchProduct.Text = "Search";
             btnSearchProduct.UseVisualStyleBackColor = true;
             // 
+            // btnBack
+            // 
+            btnBack.Location = new Point(808, 61);
+            btnBack.Name = "btnBack";
+            btnBack.Size = new Size(150, 34);
+            btnBack.TabIndex = 6;
+            btnBack.Text = "Back";
+            btnBack.UseVisualStyleBackColor = true;
+            btnBack.Click += btnBack_Click;
+            // 
             // ProductCustomerForm
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1252, 395);
+            Controls.Add(btnBack);
             Controls.Add(btnSearchProduct);
             Controls.Add(label2);
             Controls.Add(dgvProducts);
@@ -193,5 +213,6 @@
         private DataGridViewTextBoxColumn Size;
         private DataGridViewTextBoxColumn Material;
         private DataGridViewTextBoxColumn Karat;
+        private Button btnBack;
     }
 }

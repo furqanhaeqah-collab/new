@@ -23,5 +23,18 @@
     "C:\\Users\\goodl\\.nuget\\packages\\system.data.sqlclient\\4.9.1\\system.data.sqlclient.4.9.1.nupkg.sha512",
     "C:\\Users\\goodl\\.nuget\\packages\\system.threading.ratelimiting\\10.0.15\\system.threading.ratelimiting.10.0.15.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.Bcl.Cryptography' 10.0.15 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+      "projectPath": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\BusinessProject.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\BusinessProject.csproj",
+      "libraryId": "Microsoft.Bcl.Cryptography",
+      "targetGraphs": [
+        "net10.0-windows"
+      ]
+    }
+  ]
 }

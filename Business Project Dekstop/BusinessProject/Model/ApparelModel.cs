@@ -6,12 +6,10 @@ namespace BusinessProject.Model
 {
     public class ApparelModel : ProductModel
     {
-        public string Size;
         public string Material;
         public ApparelModel() { }
-        public ApparelModel(string productId, string productName, int productPrice, int productQuantity, string apparelSize, string apparelmaterial) : base(productId, productName, productPrice, productQuantity)
+        public ApparelModel(string productId, string productName, int productPrice, int productQuantity, string apparelmaterial) : base(productId, productName, productPrice, productQuantity)
         {
-            Size = apparelSize;
             Material = apparelmaterial;
         }
         public new string CategoryName()
@@ -24,7 +22,7 @@ namespace BusinessProject.Model
         }
         public override string ToString()
         {
-            return ProductId + ProductName + Price.ToString() + Quantity.ToString() + Size + Material;
+            return ProductId + ProductName + Price.ToString() + Quantity.ToString() + Material;
         }
     }
 }

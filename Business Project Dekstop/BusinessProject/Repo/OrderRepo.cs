@@ -1,7 +1,7 @@
 ﻿using BusinessProject.Model;
 using System;
 using System.Collections.Generic;
-using System.Data.SqlClient;
+using Microsoft.Data.SqlClient;
 using System.Text;
 
 namespace BusinessProject.Repo
@@ -13,7 +13,7 @@ namespace BusinessProject.Repo
         {
             using (SqlConnection sql = new SqlConnection(DbConnection))
             {
-                string query = "INSERT INTO Order (OrderId, ProductId, CustomerId, Quantity, TotalPrice) VALUES (@OrderId, @ProductId, @CustomerId, @Quantity, @TotalPrice)";
+                string query = "INSERT INTO [Order] (OrderId, ProductId, CustomerId, Quantity, TotalPrice) VALUES (@OrderId, @ProductId, @CustomerId, @Quantity, @TotalPrice)";
                 SqlCommand cmd = new SqlCommand(query, sql);
                 cmd.Parameters.AddWithValue("@OrderId", order.OrderId);
                 cmd.Parameters.AddWithValue("@ProductId", order.ProductId);
@@ -33,7 +33,7 @@ namespace BusinessProject.Repo
         {
             using (SqlConnection sql = new SqlConnection(DbConnection))
             {
-                string query = "DELETE FROM Order WHERE OrderId=@OrderId";
+                string query = "DELETE FROM [Order] WHERE OrderId=@OrderId";
                 SqlCommand cmd = new SqlCommand(query, sql);
                 cmd.Parameters.AddWithValue("@OrderId", orderId);
                 sql.Open();
@@ -50,7 +50,7 @@ namespace BusinessProject.Repo
             List<OrderModel> orders = new List<OrderModel>();
             using (SqlConnection sql = new SqlConnection(DbConnection))
             {
-                string query = "SELECT * FROM Order";
+                string query = "SELECT * FROM [Order]";
                 SqlCommand cmd = new SqlCommand(query, sql);
                 sql.Open();
                 SqlDataReader reader = cmd.ExecuteReader();
@@ -73,7 +73,7 @@ namespace BusinessProject.Repo
         {
             using (SqlConnection sql = new SqlConnection(DbConnection))
             {
-                string query = "SELECT * FROM Order WHERE OrderId=@OrderId";
+                string query = "SELECT * FROM [Order] WHERE OrderId=@OrderId";
                 SqlCommand cmd = new SqlCommand(query, sql);
                 cmd.Parameters.AddWithValue("@OrderId", orderId);
                 sql.Open();

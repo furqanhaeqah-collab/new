@@ -65,30 +65,35 @@
             productToolStripMenuItem.Name = "productToolStripMenuItem";
             productToolStripMenuItem.Size = new Size(90, 29);
             productToolStripMenuItem.Text = "Product";
+            productToolStripMenuItem.Click += ProductToolStripMenuItem_Click;
             // 
             // orderToolStripMenuItem
             // 
             orderToolStripMenuItem.Name = "orderToolStripMenuItem";
             orderToolStripMenuItem.Size = new Size(74, 29);
             orderToolStripMenuItem.Text = "Order";
+            orderToolStripMenuItem.Click += OrderToolStripMenuItem_Click;
             // 
             // feedbackToolStripMenuItem
             // 
             feedbackToolStripMenuItem.Name = "feedbackToolStripMenuItem";
             feedbackToolStripMenuItem.Size = new Size(103, 29);
             feedbackToolStripMenuItem.Text = "Feedback";
+            feedbackToolStripMenuItem.Click += feedbackToolStripMenuItem_Click;
             // 
             // logOutToolStripMenuItem
             // 
             logOutToolStripMenuItem.Name = "logOutToolStripMenuItem";
             logOutToolStripMenuItem.Size = new Size(63, 29);
             logOutToolStripMenuItem.Text = "User";
+            logOutToolStripMenuItem.Click += userToolStripMenuItem_Click;
             // 
             // logoutToolStripMenuItem1
             // 
             logoutToolStripMenuItem1.Name = "logoutToolStripMenuItem1";
             logoutToolStripMenuItem1.Size = new Size(85, 29);
             logoutToolStripMenuItem1.Text = "Logout";
+            logoutToolStripMenuItem1.Click += logOutToolStripMenuItem_Click;
             // 
             // lblHeading
             // 

@@ -47,12 +47,12 @@ namespace BusinessProject.Forms
                 LoadAllProducts();
                 return;
             }
-            if (int.TryParse(query, out int searchId))
+            if (string.IsNullOrWhiteSpace(query))
             {
-                try
+            try
                 {
                     List<ProductModel> allProducts = _productService.GetAll();
-                    var filtered = allProducts.Where(p => p.ProductId == searchId.ToString()).ToList();
+                    var filtered = allProducts.Where(p => p.ProductId == query.ToString()).ToList();
                     BindProductsToGrid(filtered);
                 }
                 catch (Exception ex)
@@ -86,12 +86,16 @@ namespace BusinessProject.Forms
                 p.ProductName,
                 p.Price,
                 p.Quantity,
-                Size = (p is ApparelModel apparel) ? apparel.Size : "-",
-                Material = (p is ShoesModel shoes) ? shoes.Material : "-",
+                Material = (p is ApparelModel apparel) ? apparel.Material : "-",
+                Size = (p is ShoesModel shoes) ? shoes.Size : "-",
                 Karat = (p is AccessoriesModel acc) ? acc.Karat.ToString() : "-"
             }).ToList();
 
             dgvProducts.DataSource = gridRows;
+        }
+        private void btnBack_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
         private void btnSearch_Click(object sender, EventArgs e)
         {
@@ -101,19 +105,19 @@ namespace BusinessProject.Forms
                 LoadAllProducts();
                 return;
             }
-            if (!int.TryParse(searchInput, out int productId))
+            if (string.IsNullOrWhiteSpace(searchInput))
             {
-                MessageBox.Show("Please enter a valid Product ID.", "Invalid Input", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Enter a valid Product ID to delete.", "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
             try
             {
-                ProductModel product = _productService.Find(productId.ToString());
+                ProductModel product = _productService.Find(searchInput);
                 dgvProducts.Rows.Clear();
                 if (product != null)
                 {
-                    string size = (product as ApparelModel)?.Size ?? (product as ShoesModel)?.Size ?? "";
-                    string material = (product as ShoesModel)?.Material ?? (product as AccessoriesModel)?.Material ?? "";
+                    string size = (product as ApparelModel)?.Material ?? "";
+                    string material = (product as ShoesModel)?.Size ?? "";
                     string karat = (product as AccessoriesModel)?.Karat ?? "";
                     dgvProducts.Rows.Add(
                         product.ProductId,
@@ -127,7 +131,7 @@ namespace BusinessProject.Forms
                 }
                 else
                 {
-                    MessageBox.Show($"No product found with ID {productId}.", "Not Found", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show($"No product found with ID {searchInput}.", "Not Found", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
             }
             catch (Exception ex)

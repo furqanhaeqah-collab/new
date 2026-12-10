@@ -34,9 +34,7 @@ namespace BusinessProject.Forms
         }
         private void btnAdd_Click(object sender, EventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(txtName.Text) ||
-                string.IsNullOrWhiteSpace(txtFeedback.Text) ||
-                !int.TryParse(txtRating.Text.Trim(), out int rating))
+            if (string.IsNullOrWhiteSpace(txtName.Text) || string.IsNullOrWhiteSpace(txtFeedback.Text) || !int.TryParse(txtRating.Text.Trim(), out int rating))
             {
                 MessageBox.Show("Please enter Name, Feedback, and a numeric Rating (e.g., 1-5).", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;

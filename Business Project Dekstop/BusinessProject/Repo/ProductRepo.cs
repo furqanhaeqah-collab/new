@@ -1,7 +1,7 @@
 ﻿using BusinessProject.Model;
 using System;
 using System.Collections.Generic;
-using System.Data.SqlClient;
+using Microsoft.Data.SqlClient;
 using System.Text;
 
 namespace BusinessProject.Repo
@@ -17,9 +17,9 @@ namespace BusinessProject.Repo
             string Karat = null;
             switch (product)
             {
-                case AccessoriesModel accessory: ProductType = "Accessory"; Material = accessory.Material; Karat = accessory.Karat.ToString(); break;
-                case ApparelModel apparel: ProductType = "Apparel"; Size = apparel.Size; Material = apparel.Material; break;
-                case ShoesModel shoe: ProductType = "Shoe"; Size = shoe.Size; Material = shoe.Material; break;
+                case AccessoriesModel accessory: ProductType = "Accessory"; Karat = accessory.Karat.ToString(); break;
+                case ApparelModel apparel: ProductType = "Apparel"; Material = apparel.Material; break;
+                case ShoesModel shoe: ProductType = "Shoe"; Size = shoe.Size; break;
                 default: throw new ArgumentException("Invalid product type");
             }
             using (SqlConnection sql = new SqlConnection(DbConnection))
@@ -55,18 +55,15 @@ namespace BusinessProject.Repo
             {
                 case AccessoriesModel a:
                     ProductType = "Accessory";
-                    Material = a.Material;
                     Karat = a.Karat;
                     break;
                 case ApparelModel a:
                     ProductType = "Apparel";
-                    Size = a.Size;
                     Material = a.Material;
                     break;
                 case ShoesModel s:
                     ProductType = "Shoe";
                     Size = s.Size;
-                    Material = s.Material;
                     break;
 
                 default: throw new ArgumentException("Invalid product type");
@@ -153,7 +150,6 @@ namespace BusinessProject.Repo
                 case "Accessory":
                     product = new AccessoriesModel()
                     {
-                        Material = reader["Material"] == DBNull.Value ? null : reader["Material"].ToString(),
                         Karat = reader["Karat"] == DBNull.Value ? null : reader["Karat"].ToString()
                     };
                     break;
@@ -161,25 +157,23 @@ namespace BusinessProject.Repo
                 case "Apparel":
                     product = new ApparelModel()
                     {
-                        Size = reader["Size"] == DBNull.Value ? null : reader["Size"].ToString(),
-                        Material = reader["Material"] == DBNull.Value ? null : reader["Material  "].ToString()
+                        Material = reader["Material"] == DBNull.Value ? null : reader["Material"].ToString()
                     };
                     break;
 
                 case "Shoe":
                     product = new ShoesModel()
                     {
-                        Size = reader["Size"] == DBNull.Value ? null : reader["Size"].ToString(),
-                        Material = reader["Material"] == DBNull.Value ? null : reader["Material"].ToString()
+                        Size = reader["Size"] == DBNull.Value ? null : reader["Size"].ToString()
                     };
                     break;
 
                 default: throw new Exception("Unknown product type");
             }
-            product.ProductId = reader["ProductID"].ToString();
-            product.ProductName = reader["Name"].ToString();
+            product.ProductId = reader["ProductId"].ToString();
+            product.ProductName = reader["ProductName"].ToString();
             product.Price = Convert.ToDecimal(reader["Price"]);
-            product.Quantity = Convert.ToInt32(reader["StockQuantity"]);
+            product.Quantity = Convert.ToInt32(reader["Quantity"]);
             return product;
         }
     }

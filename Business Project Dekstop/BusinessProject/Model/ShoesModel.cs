@@ -7,16 +7,14 @@ namespace BusinessProject.Model
     public class ShoesModel : ProductModel
     {
         public string Size;
-        public string Material;
         public ShoesModel() { }
-        public ShoesModel(string ProductId, string ProductName, int Price, int Quantity, string shoesSize, string shoesMaterial) : base(ProductId, ProductName, Price, Quantity)
+        public ShoesModel(string ProductId, string ProductName, int Price, int Quantity, string shoesSize) : base(ProductId, ProductName, Price, Quantity)
         {
             Size = shoesSize;
-            Material = shoesMaterial;
         }
         public override string ToString()
         {
-            return ProductId + ProductName + Price.ToString() + Quantity.ToString() + Size + Material;
+            return ProductId + ProductName + Price.ToString() + Quantity.ToString() + Size;
         }
         public new string CategoryName()
         {

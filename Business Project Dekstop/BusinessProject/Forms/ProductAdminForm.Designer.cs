@@ -32,14 +32,6 @@
             txtSearchProduct = new TextBox();
             label1 = new Label();
             dgvProducts = new DataGridView();
-            ProductId = new DataGridViewTextBoxColumn();
-            ProductName = new DataGridViewTextBoxColumn();
-            Price = new DataGridViewTextBoxColumn();
-            Quantity = new DataGridViewTextBoxColumn();
-            ProductType = new DataGridViewTextBoxColumn();
-            Size = new DataGridViewTextBoxColumn();
-            Material = new DataGridViewTextBoxColumn();
-            Karat = new DataGridViewTextBoxColumn();
             productRepoBindingSource = new BindingSource(components);
             btnAdd = new Button();
             btnUpdate = new Button();
@@ -56,6 +48,14 @@
             label3 = new Label();
             btnSearch = new Button();
             btnBack = new Button();
+            btnViewAll = new Button();
+            ProductId = new DataGridViewTextBoxColumn();
+            ProductName = new DataGridViewTextBoxColumn();
+            Price = new DataGridViewTextBoxColumn();
+            Quantity = new DataGridViewTextBoxColumn();
+            Size = new DataGridViewTextBoxColumn();
+            Material = new DataGridViewTextBoxColumn();
+            Karat = new DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)dgvProducts).BeginInit();
             ((System.ComponentModel.ISupportInitialize)productRepoBindingSource).BeginInit();
             SuspendLayout();
@@ -82,82 +82,19 @@
             dgvProducts.AutoGenerateColumns = false;
             dgvProducts.BackgroundColor = SystemColors.ControlLight;
             dgvProducts.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvProducts.Columns.AddRange(new DataGridViewColumn[] { ProductId, ProductName, Price, Quantity, ProductType, Size, Material, Karat });
+            dgvProducts.Columns.AddRange(new DataGridViewColumn[] { ProductId, ProductName, Price, Quantity, Size, Material, Karat });
             dgvProducts.DataSource = productRepoBindingSource;
             dgvProducts.Location = new Point(12, 146);
             dgvProducts.Name = "dgvProducts";
             dgvProducts.RowHeadersVisible = false;
             dgvProducts.RowHeadersWidth = 62;
             dgvProducts.ShowCellErrors = false;
-            dgvProducts.Size = new Size(1203, 225);
+            dgvProducts.Size = new Size(1037, 225);
             dgvProducts.TabIndex = 3;
-            // 
-            // ProductId
-            // 
-            ProductId.DataPropertyName = "ProductId";
-            ProductId.HeaderText = "Id";
-            ProductId.MinimumWidth = 8;
-            ProductId.Name = "ProductId";
-            ProductId.Width = 150;
-            // 
-            // ProductName
-            // 
-            ProductName.DataPropertyName = "ProductName";
-            ProductName.HeaderText = "Name";
-            ProductName.MinimumWidth = 8;
-            ProductName.Name = "ProductName";
-            ProductName.Width = 150;
-            // 
-            // Price
-            // 
-            Price.DataPropertyName = "Price";
-            Price.HeaderText = "Price";
-            Price.MinimumWidth = 8;
-            Price.Name = "Price";
-            Price.Width = 150;
-            // 
-            // Quantity
-            // 
-            Quantity.HeaderText = "Quantity";
-            Quantity.MinimumWidth = 8;
-            Quantity.Name = "Quantity";
-            Quantity.Width = 150;
-            // 
-            // ProductType
-            // 
-            ProductType.HeaderText = "Category";
-            ProductType.MinimumWidth = 8;
-            ProductType.Name = "ProductType";
-            ProductType.Width = 150;
-            // 
-            // Size
-            // 
-            Size.HeaderText = "Size";
-            Size.MinimumWidth = 8;
-            Size.Name = "Size";
-            Size.Width = 150;
-            // 
-            // Material
-            // 
-            Material.HeaderText = "Material";
-            Material.MinimumWidth = 8;
-            Material.Name = "Material";
-            Material.Width = 150;
-            // 
-            // Karat
-            // 
-            Karat.HeaderText = "Karat";
-            Karat.MinimumWidth = 8;
-            Karat.Name = "Karat";
-            Karat.Width = 150;
-            // 
-            // productRepoBindingSource
-            // 
-            productRepoBindingSource.DataSource = typeof(Repo.ProductRepo);
             // 
             // btnAdd
             // 
-            btnAdd.Location = new Point(1060, 386);
+            btnAdd.Location = new Point(1081, 219);
             btnAdd.Name = "btnAdd";
             btnAdd.Size = new Size(140, 34);
             btnAdd.TabIndex = 4;
@@ -167,7 +104,7 @@
             // 
             // btnUpdate
             // 
-            btnUpdate.Location = new Point(1060, 438);
+            btnUpdate.Location = new Point(1081, 281);
             btnUpdate.Name = "btnUpdate";
             btnUpdate.Size = new Size(140, 34);
             btnUpdate.TabIndex = 5;
@@ -177,7 +114,7 @@
             // 
             // btnDelete
             // 
-            btnDelete.Location = new Point(1060, 483);
+            btnDelete.Location = new Point(1081, 337);
             btnDelete.Name = "btnDelete";
             btnDelete.Size = new Size(140, 34);
             btnDelete.TabIndex = 6;
@@ -234,7 +171,6 @@
             txtCategory.Size = new Size(188, 31);
             txtCategory.TabIndex = 13;
             txtCategory.Text = "Enter Category";
-            txtCategory.TextChanged += txtCategory_TextChanged;
             // 
             // txtSize
             // 
@@ -282,18 +218,86 @@
             // 
             // btnBack
             // 
-            btnBack.Location = new Point(1060, 536);
+            btnBack.Location = new Point(1060, 532);
             btnBack.Name = "btnBack";
             btnBack.Size = new Size(140, 34);
             btnBack.TabIndex = 19;
             btnBack.Text = "Back";
             btnBack.UseVisualStyleBackColor = true;
+            btnBack.Click += btnBack_Click;
+            // 
+            // btnViewAll
+            // 
+            btnViewAll.Location = new Point(1081, 158);
+            btnViewAll.Name = "btnViewAll";
+            btnViewAll.Size = new Size(140, 34);
+            btnViewAll.TabIndex = 20;
+            btnViewAll.Text = "View All";
+            btnViewAll.UseVisualStyleBackColor = true;
+            btnViewAll.Click += btnViewAll_Click;
+            // 
+            // ProductId
+            // 
+            ProductId.DataPropertyName = "ProductId";
+            ProductId.HeaderText = "Id";
+            ProductId.MinimumWidth = 8;
+            ProductId.Name = "ProductId";
+            ProductId.Width = 150;
+            // 
+            // ProductName
+            // 
+            ProductName.DataPropertyName = "ProductName";
+            ProductName.HeaderText = "Name";
+            ProductName.MinimumWidth = 8;
+            ProductName.Name = "ProductName";
+            ProductName.Width = 150;
+            // 
+            // Price
+            // 
+            Price.DataPropertyName = "Price";
+            Price.HeaderText = "Price";
+            Price.MinimumWidth = 8;
+            Price.Name = "Price";
+            Price.Width = 150;
+            // 
+            // Quantity
+            // 
+            Quantity.DataPropertyName = "Quantity";
+            Quantity.HeaderText = "Quantity";
+            Quantity.MinimumWidth = 8;
+            Quantity.Name = "Quantity";
+            Quantity.Width = 150;
+            // 
+            // Size
+            // 
+            Size.DataPropertyName = "Size";
+            Size.HeaderText = "Size";
+            Size.MinimumWidth = 8;
+            Size.Name = "Size";
+            Size.Width = 150;
+            // 
+            // Material
+            // 
+            Material.DataPropertyName = "Material";
+            Material.HeaderText = "Material";
+            Material.MinimumWidth = 8;
+            Material.Name = "Material";
+            Material.Width = 150;
+            // 
+            // Karat
+            // 
+            Karat.DataPropertyName = "Karat";
+            Karat.HeaderText = "Karat";
+            Karat.MinimumWidth = 8;
+            Karat.Name = "Karat";
+            Karat.Width = 150;
             // 
             // ProductAdminForm
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1233, 606);
+            Controls.Add(btnViewAll);
             Controls.Add(btnBack);
             Controls.Add(btnSearch);
             Controls.Add(label3);
@@ -340,11 +344,11 @@
         private Label label3;
         private Button btnSearch;
         private Button btnBack;
+        private Button btnViewAll;
         private DataGridViewTextBoxColumn ProductId;
         private DataGridViewTextBoxColumn ProductName;
         private DataGridViewTextBoxColumn Price;
         private DataGridViewTextBoxColumn Quantity;
-        private DataGridViewTextBoxColumn ProductType;
         private DataGridViewTextBoxColumn Size;
         private DataGridViewTextBoxColumn Material;
         private DataGridViewTextBoxColumn Karat;

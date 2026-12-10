@@ -33,6 +33,11 @@ namespace BusinessProject.Forms
             feedbackForm.Show();
             this.Hide();
         }
+        private void userToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            UserForm userForm = new UserForm();
+            userForm.Show();
+        }
         private void logOutToolStripMenuItem_Click(object sender, EventArgs e)
         {
             DialogResult result = MessageBox.Show(

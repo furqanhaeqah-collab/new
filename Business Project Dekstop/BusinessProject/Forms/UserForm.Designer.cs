@@ -44,7 +44,7 @@
             // 
             dgvUsers.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvUsers.Columns.AddRange(new DataGridViewColumn[] { UserName, Password, Role });
-            dgvUsers.Location = new Point(34, 203);
+            dgvUsers.Location = new Point(34, 172);
             dgvUsers.Name = "dgvUsers";
             dgvUsers.RowHeadersVisible = false;
             dgvUsers.RowHeadersWidth = 62;
@@ -101,7 +101,7 @@
             // 
             // btnSearch
             // 
-            btnSearch.Location = new Point(360, 92);
+            btnSearch.Location = new Point(366, 120);
             btnSearch.Name = "btnSearch";
             btnSearch.Size = new Size(112, 34);
             btnSearch.TabIndex = 4;
@@ -111,7 +111,7 @@
             // 
             // btnView
             // 
-            btnView.Location = new Point(360, 144);
+            btnView.Location = new Point(34, 470);
             btnView.Name = "btnView";
             btnView.Size = new Size(112, 34);
             btnView.TabIndex = 5;

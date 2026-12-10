@@ -222,6 +222,7 @@
             Controls.Add(dgvOrders);
             Name = "OrderForm";
             Text = "Order";
+            Load += OrderForm_Load_1;
             ((System.ComponentModel.ISupportInitialize)dgvOrders).EndInit();
             ResumeLayout(false);
             PerformLayout();
