@@ -46,5 +46,10 @@ namespace BusinessProject.Service
             }
             return false;
         }
+        public string GenerateNextOrderId()
+        {
+            string orderId = _repositry.GenerateNextOrderId();
+            return orderId;
+        }
     }
 }

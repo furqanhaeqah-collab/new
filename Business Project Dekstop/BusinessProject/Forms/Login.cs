@@ -21,9 +21,6 @@ namespace BusinessProject.Forms
             this.AcceptButton = loginbutton;
             this.CancelButton = ExitButton;
         }
-        private void UsernameTextBox_TextChanged(object sender, EventArgs e)
-        {
-        }
         private void PasswordCheckBox_CheckedChanged(object sender, EventArgs e)
         {
             PasswordTextBox.UseSystemPasswordChar = !ShowPasswordCheckBox.Checked;
@@ -48,11 +45,6 @@ namespace BusinessProject.Forms
                         AdminDashboardForm adminForm = new AdminDashboardForm();
                         adminForm.Show();
                     }
-                    else if (Role == "Customer")
-                    {
-                        CustomerDashboardForm customerForm = new CustomerDashboardForm();
-                        customerForm.Show();
-                    }
                     else
                     {
                         MessageBox.Show("Invalid username or password.", "Login Failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
@@ -74,9 +66,14 @@ namespace BusinessProject.Forms
                 Application.Exit();
             }
         }
-        private void CustomerLink_Click(object sender, EventArgs e)
+        private void CustomerSigninLink_Click(object sender, EventArgs e)
         {
             CustomerSignInForm customerForm = new CustomerSignInForm();
+            customerForm.ShowDialog(this);
+        }
+        private void CustomerLogInLink_Click(object sender, EventArgs e)
+        {
+            CustomerLogInForm customerForm = new CustomerLogInForm();
             customerForm.ShowDialog(this);
         }
     }

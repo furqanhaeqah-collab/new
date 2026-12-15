@@ -44,6 +44,8 @@
             btnClear = new Button();
             btnBack = new Button();
             btnSearch = new Button();
+            label6 = new Label();
+            txtSearchName = new TextBox();
             ((System.ComponentModel.ISupportInitialize)dgvFeedback).BeginInit();
             SuspendLayout();
             // 
@@ -182,7 +184,7 @@
             // 
             // btnSearch
             // 
-            btnSearch.Location = new Point(537, 340);
+            btnSearch.Location = new Point(366, 62);
             btnSearch.Name = "btnSearch";
             btnSearch.Size = new Size(112, 34);
             btnSearch.TabIndex = 14;
@@ -190,11 +192,29 @@
             btnSearch.UseVisualStyleBackColor = true;
             btnSearch.Click += btnSearch_Click;
             // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Location = new Point(27, 67);
+            label6.Name = "label6";
+            label6.Size = new Size(108, 25);
+            label6.TabIndex = 15;
+            label6.Text = "Enter Name:";
+            // 
+            // txtSearchName
+            // 
+            txtSearchName.Location = new Point(141, 64);
+            txtSearchName.Name = "txtSearchName";
+            txtSearchName.Size = new Size(150, 31);
+            txtSearchName.TabIndex = 16;
+            // 
             // FeedbackForm
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(txtSearchName);
+            Controls.Add(label6);
             Controls.Add(btnSearch);
             Controls.Add(btnBack);
             Controls.Add(btnClear);
@@ -234,5 +254,7 @@
         private DataGridViewTextBoxColumn rating;
         private Button btnBack;
         private Button btnSearch;
+        private Label label6;
+        private TextBox txtSearchName;
     }
 }

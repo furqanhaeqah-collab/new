@@ -14,14 +14,19 @@ namespace BusinessProject.Forms
     public partial class OrderForm : Form
     {
         private readonly OrderService _orderService;
+        private readonly ProductService _productService;
         public OrderForm()
         {
             InitializeComponent();
             _orderService = new OrderService();
+            _productService = new ProductService();
         }
         private void OrderForm_Load(object sender, EventArgs e)
         {
             LoadOrdersGrid(_orderService.GetAll());
+            LoadNextOrderId();
+            txtOrderId.ReadOnly = true;
+            txtTotalPrice.ReadOnly = true;
         }
         private void LoadOrdersGrid(List<OrderModel> orders)
         {
@@ -63,60 +68,68 @@ namespace BusinessProject.Forms
                 MessageBox.Show("Please enter a valid numeric Order ID.", "Invalid Input", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
-        private void btnPlaceOrder_Click(object sender, EventArgs e)
+        private void LoadNextOrderId()
         {
-            try
-            {
-                if (!int.TryParse(txtOrderId.Text.Trim(), out int orderId) ||
-                    !int.TryParse(txtProductId.Text.Trim(), out int productId) ||
-                    !int.TryParse(txtCustomerId.Text.Trim(), out int customerId) ||
-                    !int.TryParse(txtQuantity.Text.Trim(), out int quantity) ||
-                    !float.TryParse(txtTotalPrice.Text.Trim(), out float totalPrice))
-                {
-                    MessageBox.Show("Enter Valid values.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                    return;
-                }
-                OrderModel newOrder = new OrderModel
-                {
-                    OrderId = orderId.ToString(),
-                    ProductId = productId.ToString(),
-                    CustomerId = customerId.ToString(),
-                    Quantity = quantity,
-                    TotalPrice = totalPrice
-                };
-                bool isPlaced = _orderService.Add(newOrder);
+            txtOrderId.Text = _orderService.GenerateNextOrderId();
+        }
+        private void txtProductId_TextChanged(object sender, EventArgs e)
+        {
+            UpdateTotalPrice();
+        }
 
-                if (isPlaced)
+        private void txtQuantity_TextChanged(object sender, EventArgs e)
+        {
+            UpdateTotalPrice();
+        }
+
+        private void UpdateTotalPrice()
+        {
+            string productId = txtProductId.Text.Trim();
+            string qtyText = txtQuantity.Text.Trim();
+
+            if (!string.IsNullOrEmpty(productId) && int.TryParse(qtyText, out int quantity) && quantity > 0)
+            {
+                decimal unitPrice = _productService.GetProductPrice(productId);
+                if (unitPrice > 0)
                 {
-                    MessageBox.Show("Order successfully placed!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                    ClearInputs();
-                    LoadOrdersGrid(_orderService.GetAll());
+                    decimal totalPrice = unitPrice * quantity;
+                    txtTotalPrice.Text = totalPrice.ToString("0.00");
                 }
                 else
                 {
-                    MessageBox.Show("Order cannot be placed.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    txtTotalPrice.Text = "0.00"; // Product ID not found
                 }
             }
-            catch (Exception ex)
+            else
             {
-                MessageBox.Show("Database Error: " + ex.Message, "Exception", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                txtTotalPrice.Text = string.Empty;
             }
         }
-        private void btnBack_Click(object sender, EventArgs e)
+        private void btnPlaceOrder_Click(object sender, EventArgs e)
         {
-            this.Close();
-        }
-        private void ClearInputs()
-        {
-            txtOrderId.Clear();
+            string orderId = txtOrderId.Text.Trim();
+            string productId = txtProductId.Text.Trim();
+            string customerId = txtCustomerId.Text.Trim();
+            if (string.IsNullOrEmpty(productId) || string.IsNullOrEmpty(customerId) || !int.TryParse(txtQuantity.Text.Trim(), out int quantity) || quantity <= 0)
+            {
+                MessageBox.Show("Please enter valid Product ID, Customer ID, and Quantity.","Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            if (!decimal.TryParse(txtTotalPrice.Text, out decimal totalPrice) || totalPrice <= 0)
+            {
+                MessageBox.Show("Invalid Product ID or price is zero.", "Product Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+            MessageBox.Show($"Order {orderId} placed successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
             txtProductId.Clear();
             txtCustomerId.Clear();
             txtQuantity.Clear();
             txtTotalPrice.Clear();
+            LoadNextOrderId();
         }
-        private void OrderForm_Load_1(object sender, EventArgs e)
+        private void btnBack_Click(object sender, EventArgs e)
         {
-
+            this.Close();
         }
     }
 }

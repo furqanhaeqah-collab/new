@@ -29,7 +29,8 @@
         private void InitializeComponent()
         {
             LoginPanel = new Panel();
-            CustomerLink = new LinkLabel();
+            CustomerLogInLink = new LinkLabel();
+            CustomerSignInLink = new LinkLabel();
             loginbutton = new Button();
             ExitButton = new Button();
             ShowPasswordCheckBox = new CheckBox();
@@ -46,7 +47,8 @@
             // 
             LoginPanel.BackColor = Color.White;
             LoginPanel.BorderStyle = BorderStyle.FixedSingle;
-            LoginPanel.Controls.Add(CustomerLink);
+            LoginPanel.Controls.Add(CustomerLogInLink);
+            LoginPanel.Controls.Add(CustomerSignInLink);
             LoginPanel.Controls.Add(loginbutton);
             LoginPanel.Controls.Add(ExitButton);
             LoginPanel.Controls.Add(ShowPasswordCheckBox);
@@ -56,22 +58,34 @@
             LoginPanel.Controls.Add(UsernameLabel);
             LoginPanel.Controls.Add(Welcome);
             LoginPanel.Controls.Add(Title);
-            LoginPanel.Location = new Point(240, 40);
+            LoginPanel.Location = new Point(194, 40);
             LoginPanel.Name = "LoginPanel";
-            LoginPanel.Size = new Size(420, 440);
+            LoginPanel.Size = new Size(550, 440);
             LoginPanel.TabIndex = 0;
             // 
-            // CustomerLink
+            // CustomerLogInLink
             // 
-            CustomerLink.AutoSize = true;
-            CustomerLink.LinkColor = Color.Navy;
-            CustomerLink.Location = new Point(255, 309);
-            CustomerLink.Name = "CustomerLink";
-            CustomerLink.Size = new Size(149, 25);
-            CustomerLink.TabIndex = 9;
-            CustomerLink.TabStop = true;
-            CustomerLink.Text = "Customer Sign In";
-            CustomerLink.Click += CustomerLink_Click;
+            CustomerLogInLink.AutoSize = true;
+            CustomerLogInLink.LinkColor = Color.Navy;
+            CustomerLogInLink.Location = new Point(379, 309);
+            CustomerLogInLink.Name = "CustomerLogInLink";
+            CustomerLogInLink.Size = new Size(170, 25);
+            CustomerLogInLink.TabIndex = 10;
+            CustomerLogInLink.TabStop = true;
+            CustomerLogInLink.Text = "/ Customer Login In";
+            CustomerLogInLink.Click += CustomerLogInLink_Click;
+            // 
+            // CustomerSignInLink
+            // 
+            CustomerSignInLink.AutoSize = true;
+            CustomerSignInLink.LinkColor = Color.Navy;
+            CustomerSignInLink.Location = new Point(231, 309);
+            CustomerSignInLink.Name = "CustomerSignInLink";
+            CustomerSignInLink.Size = new Size(149, 25);
+            CustomerSignInLink.TabIndex = 9;
+            CustomerSignInLink.TabStop = true;
+            CustomerSignInLink.Text = "Customer Sign In";
+            CustomerSignInLink.Click += CustomerSigninLink_Click;
             // 
             // loginbutton
             // 
@@ -93,7 +107,7 @@
             ExitButton.FlatStyle = FlatStyle.Flat;
             ExitButton.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
             ExitButton.ForeColor = Color.White;
-            ExitButton.Location = new Point(265, 350);
+            ExitButton.Location = new Point(387, 350);
             ExitButton.Name = "ExitButton";
             ExitButton.Size = new Size(115, 45);
             ExitButton.TabIndex = 7;
@@ -138,7 +152,6 @@
             UsernameTextBox.Name = "UsernameTextBox";
             UsernameTextBox.Size = new Size(340, 37);
             UsernameTextBox.TabIndex = 3;
-            UsernameTextBox.TextChanged += UsernameTextBox_TextChanged;
             // 
             // UsernameLabel
             // 
@@ -155,7 +168,7 @@
             Welcome.AutoSize = true;
             Welcome.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
             Welcome.ForeColor = Color.SteelBlue;
-            Welcome.Location = new Point(107, 91);
+            Welcome.Location = new Point(179, 88);
             Welcome.Name = "Welcome";
             Welcome.Size = new Size(179, 32);
             Welcome.TabIndex = 1;
@@ -166,7 +179,7 @@
             // 
             Title.Font = new Font("Segoe UI", 14F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Title.ForeColor = Color.Navy;
-            Title.Location = new Point(-51, 42);
+            Title.Location = new Point(13, 36);
             Title.Name = "Title";
             Title.Size = new Size(522, 40);
             Title.TabIndex = 0;
@@ -203,6 +216,7 @@
         private Button loginbutton;
         private Button ExitButton;
         private CheckBox ShowPasswordCheckBox;
-        private LinkLabel CustomerLink;
+        private LinkLabel CustomerSignInLink;
+        private LinkLabel CustomerLogInLink;
     }
 }

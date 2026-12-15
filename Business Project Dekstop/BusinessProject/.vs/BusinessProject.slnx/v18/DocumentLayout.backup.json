@@ -3,28 +3,116 @@
   "WorkspaceRootPath": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\forms\\feedbackform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\feedbackform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\customerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\customerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\forms\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\forms\\customersigninform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\customersigninform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\customerloginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\customerloginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\customerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\customerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\customersigninform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\customersigninform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\model\\customermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:model\\customermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\service\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:service\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\repo\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:repo\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\repo\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:repo\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\repo\\feedbackrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:repo\\feedbackrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\service\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:service\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\forms\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\forms\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\forms\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\model\\ordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:model\\ordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\forms\\feedbackform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\feedbackform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\feedbackform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\feedbackform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\feedbackform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\feedbackform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\forms\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\forms\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\orderform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\orderform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\repo\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:repo\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\userform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\userform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\productadminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\productadminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\model\\ordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:model\\ordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\customerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -39,28 +127,8 @@
       "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\productcustomerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\productadminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\productadminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\forms\\productadminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\productadminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\repo\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:repo\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\repo\\feedbackrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:repo\\feedbackrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\repo\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:repo\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\repo\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -95,30 +163,6 @@
       "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\forms\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\feedbackform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\feedbackform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|c:\\bscs_2nd_semester\\oop programming\\business project dekstop\\businessproject\\forms\\customersigninform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\customersigninform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\forms\\customersigninform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\customersigninform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\forms\\customerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{6F45BFAF-9EFA-0751-73AF-F9DA6CA9A84F}|BusinessProject.csproj|solutionrelative:forms\\customerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
@@ -134,37 +178,190 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 29,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "CustomerLogInForm.Designer.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\CustomerLogInForm.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\CustomerLogInForm.Designer.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\CustomerLogInForm.Designer.cs",
+              "RelativeToolTip": "Forms\\CustomerLogInForm.Designer.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAtwDsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T20:11:46.167Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerLogInForm.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\CustomerLogInForm.cs",
+              "RelativeDocumentMoniker": "Forms\\CustomerLogInForm.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\CustomerLogInForm.cs",
+              "RelativeToolTip": "Forms\\CustomerLogInForm.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAWwDMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T19:44:32.908Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.Designer.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\Login.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\Login.Designer.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\Login.Designer.cs",
+              "RelativeToolTip": "Forms\\Login.Designer.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAtwJkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T19:39:17.033Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerLogInForm.cs [Design]",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\CustomerLogInForm.cs",
+              "RelativeDocumentMoniker": "Forms\\CustomerLogInForm.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\CustomerLogInForm.cs [Design]",
+              "RelativeToolTip": "Forms\\CustomerLogInForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T19:29:42.511Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerModel.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Model\\CustomerModel.cs",
+              "RelativeDocumentMoniker": "Model\\CustomerModel.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Model\\CustomerModel.cs",
+              "RelativeToolTip": "Model\\CustomerModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T19:29:21.578Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Service\\CustomerService.cs",
+              "RelativeDocumentMoniker": "Service\\CustomerService.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Service\\CustomerService.cs",
+              "RelativeToolTip": "Service\\CustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T19:29:08.168Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerRepo.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Repo\\CustomerRepo.cs",
+              "RelativeDocumentMoniker": "Repo\\CustomerRepo.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Repo\\CustomerRepo.cs",
+              "RelativeToolTip": "Repo\\CustomerRepo.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T19:28:50.617Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrderForm.Designer.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\OrderForm.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\OrderForm.Designer.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\OrderForm.Designer.cs",
+              "RelativeToolTip": "Forms\\OrderForm.Designer.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAtwOYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T17:29:36.939Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Service\\OrderService.cs",
+              "RelativeDocumentMoniker": "Service\\OrderService.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Service\\OrderService.cs",
+              "RelativeToolTip": "Service\\OrderService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwDMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T17:14:25.349Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserForm.Designer.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\UserForm.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\UserForm.Designer.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\UserForm.Designer.cs",
+              "RelativeToolTip": "Forms\\UserForm.Designer.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAtwJ4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T17:49:31.944Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserForm.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\UserForm.cs",
+              "RelativeDocumentMoniker": "Forms\\UserForm.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\UserForm.cs",
+              "RelativeToolTip": "Forms\\UserForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T17:49:18.058Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "OrderForm.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\OrderForm.cs",
               "RelativeDocumentMoniker": "Forms\\OrderForm.cs",
               "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\OrderForm.cs",
               "RelativeToolTip": "Forms\\OrderForm.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAEwHIAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAUwIQAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T16:05:59.858Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 11,
               "Title": "ProductService.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Service\\ProductService.cs",
               "RelativeDocumentMoniker": "Service\\ProductService.cs",
               "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Service\\ProductService.cs",
               "RelativeToolTip": "Service\\ProductService.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAgwAgAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T15:45:57.834Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 33,
               "Title": "FeedbackModel.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Model\\FeedbackModel.cs",
               "RelativeDocumentMoniker": "Model\\FeedbackModel.cs",
@@ -173,37 +370,39 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T15:33:41.02Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 10,
               "Title": "FeedbackRepo.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Repo\\FeedbackRepo.cs",
               "RelativeDocumentMoniker": "Repo\\FeedbackRepo.cs",
               "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Repo\\FeedbackRepo.cs",
               "RelativeToolTip": "Repo\\FeedbackRepo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAA4AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T15:31:23.441Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 9,
               "Title": "OrderRepo.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Repo\\OrderRepo.cs",
               "RelativeDocumentMoniker": "Repo\\OrderRepo.cs",
               "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Repo\\OrderRepo.cs",
               "RelativeToolTip": "Repo\\OrderRepo.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAQwA8AAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwFoAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T15:30:45.668Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 35,
               "Title": "ProductModel.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Model\\ProductModel.cs",
               "RelativeDocumentMoniker": "Model\\ProductModel.cs",
@@ -212,11 +411,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T15:26:48.19Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 34,
               "Title": "ProductAdminForm.Designer.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\ProductAdminForm.Designer.cs",
               "RelativeDocumentMoniker": "Forms\\ProductAdminForm.Designer.cs",
@@ -225,11 +424,11 @@
               "ViewState": "AgIAAJgAAAAAAAAAAAAcwKwAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T14:56:53.518Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 36,
               "Title": "ApparelModel.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Model\\ApparelModel.cs",
               "RelativeDocumentMoniker": "Model\\ApparelModel.cs",
@@ -238,11 +437,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T14:47:32.811Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 37,
               "Title": "ShoesModel.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Model\\ShoesModel.cs",
               "RelativeDocumentMoniker": "Model\\ShoesModel.cs",
@@ -251,11 +450,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABpAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T14:38:18.546Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 38,
               "Title": "AccessoriesModel.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Model\\AccessoriesModel.cs",
               "RelativeDocumentMoniker": "Model\\AccessoriesModel.cs",
@@ -264,11 +463,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T14:27:54.85Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 39,
               "Title": "AdminDashboardForm.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\AdminDashboardForm.cs",
               "RelativeDocumentMoniker": "Forms\\AdminDashboardForm.cs",
@@ -277,36 +476,25 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T14:20:07.657Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "AdminDashboardForm.cs [Design]",
-              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\AdminDashboardForm.cs",
-              "RelativeDocumentMoniker": "Forms\\AdminDashboardForm.cs",
-              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\AdminDashboardForm.cs [Design]",
-              "RelativeToolTip": "Forms\\AdminDashboardForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T14:15:27.412Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 24,
               "Title": "ProductRepo.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Repo\\ProductRepo.cs",
               "RelativeDocumentMoniker": "Repo\\ProductRepo.cs",
               "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Repo\\ProductRepo.cs",
               "RelativeToolTip": "Repo\\ProductRepo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKwAAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAkwIEAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T14:12:29.729Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 32,
               "Title": "UserRepo.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Repo\\UserRepo.cs",
               "RelativeDocumentMoniker": "Repo\\UserRepo.cs",
@@ -315,11 +503,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T14:01:18.348Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 27,
               "Title": "OrderModel.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Model\\OrderModel.cs",
               "RelativeDocumentMoniker": "Model\\OrderModel.cs",
@@ -328,35 +516,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T13:56:33.892Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "OrderForm.cs [Design]",
-              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\OrderForm.cs",
-              "RelativeDocumentMoniker": "Forms\\OrderForm.cs",
-              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\OrderForm.cs [Design]",
-              "RelativeToolTip": "Forms\\OrderForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T19:01:37.189Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "UserForm.cs [Design]",
-              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\UserForm.cs",
-              "RelativeDocumentMoniker": "Forms\\UserForm.cs",
-              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\UserForm.cs [Design]",
-              "RelativeToolTip": "Forms\\UserForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T19:01:09.067Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 29,
               "Title": "ProductCustomerForm.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\ProductCustomerForm.cs",
               "RelativeDocumentMoniker": "Forms\\ProductCustomerForm.cs",
@@ -365,48 +529,26 @@
               "ViewState": "AgIAADkAAAAAAAAAAAAowGIAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T18:59:49.817Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ProductCustomerForm.cs [Design]",
-              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\ProductCustomerForm.cs",
-              "RelativeDocumentMoniker": "Forms\\ProductCustomerForm.cs",
-              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\ProductCustomerForm.cs [Design]",
-              "RelativeToolTip": "Forms\\ProductCustomerForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T18:46:00.485Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 26,
               "Title": "ProductAdminForm.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\ProductAdminForm.cs",
               "RelativeDocumentMoniker": "Forms\\ProductAdminForm.cs",
               "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\ProductAdminForm.cs",
               "RelativeToolTip": "Forms\\ProductAdminForm.cs",
-              "ViewState": "AgIAAMEAAAAAAAAAAAAAwFIAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowFIAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T18:45:11.789Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ProductAdminForm.cs [Design]",
-              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\ProductAdminForm.cs",
-              "RelativeDocumentMoniker": "Forms\\ProductAdminForm.cs",
-              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\ProductAdminForm.cs [Design]",
-              "RelativeToolTip": "Forms\\ProductAdminForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T18:41:06.28Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 28,
               "Title": "CustomerDashboardForm.cs",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\CustomerDashboardForm.cs",
               "RelativeDocumentMoniker": "Forms\\CustomerDashboardForm.cs",
@@ -415,11 +557,141 @@
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T18:34:44.89Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 7,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\Login.cs",
+              "RelativeDocumentMoniker": "Forms\\Login.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\Login.cs",
+              "RelativeToolTip": "Forms\\Login.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwDwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:23:13.983Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomerSignInForm.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\CustomerSignInForm.cs",
+              "RelativeDocumentMoniker": "Forms\\CustomerSignInForm.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\CustomerSignInForm.cs",
+              "RelativeToolTip": "Forms\\CustomerSignInForm.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:11:17.554Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FeedbackForm.Designer.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\FeedbackForm.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\FeedbackForm.Designer.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\FeedbackForm.Designer.cs",
+              "RelativeToolTip": "Forms\\FeedbackForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T20:23:41.911Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FeedbackForm.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\FeedbackForm.cs",
+              "RelativeDocumentMoniker": "Forms\\FeedbackForm.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\FeedbackForm.cs",
+              "RelativeToolTip": "Forms\\FeedbackForm.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAADgv0MAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T20:17:24.625Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:00:09.314Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdminDashboardForm.cs [Design]",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\AdminDashboardForm.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminDashboardForm.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\AdminDashboardForm.cs [Design]",
+              "RelativeToolTip": "Forms\\AdminDashboardForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T14:15:27.412Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OrderForm.cs [Design]",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\OrderForm.cs",
+              "RelativeDocumentMoniker": "Forms\\OrderForm.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\OrderForm.cs [Design]",
+              "RelativeToolTip": "Forms\\OrderForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T19:01:37.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserForm.cs [Design]",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\UserForm.cs",
+              "RelativeDocumentMoniker": "Forms\\UserForm.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\UserForm.cs [Design]",
+              "RelativeToolTip": "Forms\\UserForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T19:01:09.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ProductCustomerForm.cs [Design]",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\ProductCustomerForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ProductCustomerForm.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\ProductCustomerForm.cs [Design]",
+              "RelativeToolTip": "Forms\\ProductCustomerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:46:00.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ProductAdminForm.cs [Design]",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\ProductAdminForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ProductAdminForm.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\ProductAdminForm.cs [Design]",
+              "RelativeToolTip": "Forms\\ProductAdminForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:41:06.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
               "Title": "CustomerDashboardForm.cs [Design]",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\CustomerDashboardForm.cs",
               "RelativeDocumentMoniker": "Forms\\CustomerDashboardForm.cs",
@@ -430,20 +702,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "Login.cs",
-              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\Login.cs",
-              "RelativeDocumentMoniker": "Forms\\Login.cs",
-              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\Login.cs",
-              "RelativeToolTip": "Forms\\Login.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAgwC0AAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T18:23:13.983Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 13,
               "Title": "Login.cs [Design]",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\Login.cs",
               "RelativeDocumentMoniker": "Forms\\Login.cs",
@@ -451,81 +710,32 @@
               "RelativeToolTip": "Forms\\Login.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T18:23:09.883Z",
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "CustomerSignInForm.cs",
-              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\CustomerSignInForm.cs",
-              "RelativeDocumentMoniker": "Forms\\CustomerSignInForm.cs",
-              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\CustomerSignInForm.cs",
-              "RelativeToolTip": "Forms\\CustomerSignInForm.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAgwDsAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T18:11:17.554Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 1,
               "Title": "CustomerSignInForm.cs [Design]",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\CustomerSignInForm.cs",
               "RelativeDocumentMoniker": "Forms\\CustomerSignInForm.cs",
               "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\CustomerSignInForm.cs [Design]",
               "RelativeToolTip": "Forms\\CustomerSignInForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T18:10:59.974Z"
+              "WhenOpened": "2026-12-07T18:10:59.974Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "FeedbackForm.Designer.cs",
-              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\FeedbackForm.Designer.cs",
-              "RelativeDocumentMoniker": "Forms\\FeedbackForm.Designer.cs",
-              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\FeedbackForm.Designer.cs",
-              "RelativeToolTip": "Forms\\FeedbackForm.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T20:23:41.911Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "FeedbackForm.cs",
-              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\FeedbackForm.cs",
-              "RelativeDocumentMoniker": "Forms\\FeedbackForm.cs",
-              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\FeedbackForm.cs",
-              "RelativeToolTip": "Forms\\FeedbackForm.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAAuwCQAAABqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T20:17:24.625Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 18,
               "Title": "FeedbackForm.cs [Design]",
               "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\FeedbackForm.cs",
               "RelativeDocumentMoniker": "Forms\\FeedbackForm.cs",
               "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Forms\\FeedbackForm.cs [Design]",
               "RelativeToolTip": "Forms\\FeedbackForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T04:26:06.096Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Business Project Dekstop\\BusinessProject\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:00:09.314Z"
+              "WhenOpened": "2026-12-06T04:26:06.096Z"
             }
           ]
         }

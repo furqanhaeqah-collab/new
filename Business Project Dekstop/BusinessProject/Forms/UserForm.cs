@@ -80,5 +80,31 @@ namespace BusinessProject.Forms
                 MessageBox.Show("Failed to load users: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+        private void btnAdd_Click(object sender, EventArgs e)
+        {
+            UserModel user = new UserModel
+            {
+                UserName = txtUsername.Text.Trim(),
+                Password = txtPassword.Text.Trim(),
+                Role = txtRole.Text.Trim()
+            };
+            try
+            {
+               _userService.Add(user);
+                MessageBox.Show("User added successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                LoadAllUsers();
+                txtUsername.Clear();
+                txtPassword.Clear();
+                txtRole.Clear();
+            }
+            catch(Exception ex)
+            {
+                MessageBox.Show("Failed to add user: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+        private void btnBack_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }

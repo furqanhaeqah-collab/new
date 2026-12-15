@@ -29,11 +29,6 @@
         private void InitializeComponent()
         {
             dgvOrders = new DataGridView();
-            OrderId = new DataGridViewTextBoxColumn();
-            ProductId = new DataGridViewTextBoxColumn();
-            Column3 = new DataGridViewTextBoxColumn();
-            Quantity = new DataGridViewTextBoxColumn();
-            TotalPrice = new DataGridViewTextBoxColumn();
             label1 = new Label();
             label2 = new Label();
             txtSearch = new TextBox();
@@ -46,54 +41,24 @@
             txtTotalPrice = new TextBox();
             btnOrder = new Button();
             btnBack = new Button();
+            OrderId = new DataGridViewTextBoxColumn();
+            ProductId = new DataGridViewTextBoxColumn();
+            CustomerId = new DataGridViewTextBoxColumn();
+            Quantity = new DataGridViewTextBoxColumn();
+            TotalPrice = new DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)dgvOrders).BeginInit();
             SuspendLayout();
             // 
             // dgvOrders
             // 
             dgvOrders.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvOrders.Columns.AddRange(new DataGridViewColumn[] { OrderId, ProductId, Column3, Quantity, TotalPrice });
+            dgvOrders.Columns.AddRange(new DataGridViewColumn[] { OrderId, ProductId, CustomerId, Quantity, TotalPrice });
             dgvOrders.Location = new Point(12, 103);
             dgvOrders.Name = "dgvOrders";
             dgvOrders.RowHeadersVisible = false;
             dgvOrders.RowHeadersWidth = 62;
             dgvOrders.Size = new Size(751, 225);
             dgvOrders.TabIndex = 0;
-            // 
-            // OrderId
-            // 
-            OrderId.HeaderText = "Order ID";
-            OrderId.MinimumWidth = 8;
-            OrderId.Name = "OrderId";
-            OrderId.Width = 150;
-            // 
-            // ProductId
-            // 
-            ProductId.HeaderText = "Product ID";
-            ProductId.MinimumWidth = 8;
-            ProductId.Name = "ProductId";
-            ProductId.Width = 150;
-            // 
-            // Column3
-            // 
-            Column3.HeaderText = "Customer ID";
-            Column3.MinimumWidth = 8;
-            Column3.Name = "Column3";
-            Column3.Width = 150;
-            // 
-            // Quantity
-            // 
-            Quantity.HeaderText = "Quantity";
-            Quantity.MinimumWidth = 8;
-            Quantity.Name = "Quantity";
-            Quantity.Width = 150;
-            // 
-            // TotalPrice
-            // 
-            TotalPrice.HeaderText = "Total Price";
-            TotalPrice.MinimumWidth = 8;
-            TotalPrice.Name = "TotalPrice";
-            TotalPrice.Width = 150;
             // 
             // label1
             // 
@@ -157,28 +122,30 @@
             txtProductId.Size = new Size(154, 31);
             txtProductId.TabIndex = 7;
             txtProductId.Text = "Enter Product Id";
+            txtProductId.TextChanged += txtProductId_TextChanged;
             // 
             // txtQuantity
             // 
-            txtQuantity.Location = new Point(274, 406);
+            txtQuantity.Location = new Point(269, 367);
             txtQuantity.Name = "txtQuantity";
             txtQuantity.Size = new Size(154, 31);
             txtQuantity.TabIndex = 8;
             txtQuantity.Text = "Enter Quantity";
+            txtQuantity.TextChanged += txtQuantity_TextChanged;
             // 
             // txtCustomerId
             // 
-            txtCustomerId.Location = new Point(274, 364);
+            txtCustomerId.Location = new Point(269, 407);
             txtCustomerId.Name = "txtCustomerId";
-            txtCustomerId.Size = new Size(154, 31);
+            txtCustomerId.Size = new Size(184, 31);
             txtCustomerId.TabIndex = 9;
-            txtCustomerId.Text = "Enter Customer Id";
+            txtCustomerId.Text = "Enter Customer Name";
             // 
             // txtTotalPrice
             // 
-            txtTotalPrice.Location = new Point(443, 389);
+            txtTotalPrice.Location = new Point(477, 364);
             txtTotalPrice.Name = "txtTotalPrice";
-            txtTotalPrice.Size = new Size(150, 31);
+            txtTotalPrice.Size = new Size(136, 31);
             txtTotalPrice.TabIndex = 10;
             txtTotalPrice.Text = "Total Price";
             // 
@@ -202,6 +169,46 @@
             btnBack.UseVisualStyleBackColor = true;
             btnBack.Click += btnBack_Click;
             // 
+            // OrderId
+            // 
+            OrderId.DataPropertyName = "OrderId";
+            OrderId.HeaderText = "Order ID";
+            OrderId.MinimumWidth = 8;
+            OrderId.Name = "OrderId";
+            OrderId.Width = 150;
+            // 
+            // ProductId
+            // 
+            ProductId.DataPropertyName = "ProductId";
+            ProductId.HeaderText = "Product ID";
+            ProductId.MinimumWidth = 8;
+            ProductId.Name = "ProductId";
+            ProductId.Width = 150;
+            // 
+            // CustomerId
+            // 
+            CustomerId.DataPropertyName = "CustomerId";
+            CustomerId.HeaderText = "Customer ID";
+            CustomerId.MinimumWidth = 8;
+            CustomerId.Name = "CustomerId";
+            CustomerId.Width = 150;
+            // 
+            // Quantity
+            // 
+            Quantity.DataPropertyName = "Quantity";
+            Quantity.HeaderText = "Quantity";
+            Quantity.MinimumWidth = 8;
+            Quantity.Name = "Quantity";
+            Quantity.Width = 150;
+            // 
+            // TotalPrice
+            // 
+            TotalPrice.DataPropertyName = "TotalPrice";
+            TotalPrice.HeaderText = "Total Price";
+            TotalPrice.MinimumWidth = 8;
+            TotalPrice.Name = "TotalPrice";
+            TotalPrice.Width = 150;
+            // 
             // OrderForm
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
@@ -222,7 +229,6 @@
             Controls.Add(dgvOrders);
             Name = "OrderForm";
             Text = "Order";
-            Load += OrderForm_Load_1;
             ((System.ComponentModel.ISupportInitialize)dgvOrders).EndInit();
             ResumeLayout(false);
             PerformLayout();
@@ -248,5 +254,6 @@
         private TextBox txtTotalPrice;
         private Button btnOrder;
         private Button btnBack;
+        private DataGridViewTextBoxColumn CustomerId;
     }
 }

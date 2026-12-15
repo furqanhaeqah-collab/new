@@ -124,6 +124,24 @@ namespace BusinessProject.Repo
             }
             return null;
         }
+        public decimal GetProductPrice(string productId)
+        {
+            decimal price = 0;
+            using (SqlConnection conn = new SqlConnection(DbConnection))
+            {
+                string query = "SELECT Price FROM Products WHERE ProductId = @ProductId";
+                SqlCommand cmd = new SqlCommand(query, conn);
+                cmd.Parameters.AddWithValue("@ProductId", productId);
+                conn.Open();
+                object result = cmd.ExecuteScalar();
+
+                if (result != null && result != DBNull.Value)
+                {
+                    price = Convert.ToDecimal(result);
+                }
+            }
+            return price;
+        }
         public List<ProductModel> GetAll()
         {
             List<ProductModel> products = new List<ProductModel>();

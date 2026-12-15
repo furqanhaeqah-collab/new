@@ -69,6 +69,26 @@ namespace BusinessProject.Repo
             }
             return orders;
         }
+        public string GenerateNextOrderId()
+        {
+            string nextId = "O101";
+            using (SqlConnection conn = new SqlConnection(DbConnection))
+            {
+                string query = @"SELECT TOP 1 OrderId FROM Orders WHERE OrderId LIKE 'O%' ORDER BY CAST(SUBSTRING(OrderId, 2, LEN(OrderId)) AS INT) DESC";
+                SqlCommand cmd = new SqlCommand(query, conn);
+                conn.Open();
+                object result = cmd.ExecuteScalar();
+                if (result != null && result != DBNull.Value)
+                {
+                    string lastId = result.ToString();
+                    if (lastId.StartsWith("O") && int.TryParse(lastId.Substring(1), out int numericPart))
+                    {
+                        nextId = "O" + (numericPart + 1).ToString();
+                    }
+                }
+            }
+            return nextId;
+        }
         public OrderModel Find(string orderId)
         {
             using (SqlConnection sql = new SqlConnection(DbConnection))

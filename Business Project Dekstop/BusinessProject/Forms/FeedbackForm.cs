@@ -66,7 +66,7 @@ namespace BusinessProject.Forms
         }
         private void btnSearch_Click(object sender, EventArgs e)
         {
-            string searchName = txtName.Text.Trim();
+            string searchName = txtSearchName.Text.Trim();
             if (string.IsNullOrEmpty(searchName))
             {
                 LoadFeedbackGrid(_feedbackService.GetAll());

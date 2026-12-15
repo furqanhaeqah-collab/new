@@ -12,30 +12,31 @@ namespace BusinessProject.Forms
 {
     public partial class CustomerSignInForm : Form
     {
-        private readonly UserService userService;
+        private readonly CustomerService _customerService;
         public CustomerSignInForm()
         {
             InitializeComponent();
-            userService = new UserService();
+            _customerService = new CustomerService();
         }
         private void btnSignIn_Click(object sender, EventArgs e)
         {
-            string username = txtUserName.Text.Trim();
-            string password = txtPassword.Text.Trim();
-            if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(password))
+            string CustomerId = txtCustomerId.Text.Trim();
+            string CustomerName = txtCustomerName.Text.Trim();
+            string Password = txtPassword.Text.Trim();
+            if (string.IsNullOrEmpty(CustomerId) || string.IsNullOrEmpty(CustomerName) || string.IsNullOrEmpty(Password))
             {
-                MessageBox.Show("Please enter both Username and Password.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please fill in all fields.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
             try
             {
-                UserModel Customer = new UserModel
+                CustomerModel Customer = new CustomerModel
                 {
-                    UserName = username,
-                    Password = password,
-                    Role = "Customer"
+                    CustomerId = CustomerId,
+                    CustomerName = CustomerName,
+                    Password = Password
                 };
-                bool isSaved = userService.Add(Customer);
+                bool isSaved = _customerService.Add(Customer);
                 MessageBox.Show("Customer account created successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 LoginForm loginForm = new LoginForm();
                 loginForm.Show();
@@ -48,9 +49,11 @@ namespace BusinessProject.Forms
         }
         private void btnClear_Click(object sender, EventArgs e)
         {
-            txtUserName.Clear();
+            txtCustomerId.Clear();
+            txtCustomerName.Clear();
             txtPassword.Clear();
-            txtUserName.Focus();
+            txtCustomerName.Focus();
+            txtCustomerId.Focus();
         }
         private void btnBack_Click(object sender, EventArgs e)
         {

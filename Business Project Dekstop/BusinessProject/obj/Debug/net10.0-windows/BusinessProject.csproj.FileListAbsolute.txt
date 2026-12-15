@@ -72,3 +72,5 @@ C:\BSCS_2nd_Semester\OOP Programming\Business Project Dekstop\BusinessProject\bi
 C:\BSCS_2nd_Semester\OOP Programming\Business Project Dekstop\BusinessProject\bin\Debug\net10.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
 C:\BSCS_2nd_Semester\OOP Programming\Business Project Dekstop\BusinessProject\bin\Debug\net10.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
 C:\BSCS_2nd_Semester\OOP Programming\Business Project Dekstop\BusinessProject\obj\Debug\net10.0-windows\BusinessProject.Forms.ProductCustomerForm.resources
+C:\BSCS_2nd_Semester\OOP Programming\Business Project Dekstop\BusinessProject\bin\Debug\net10.0-windows\BusinessProject.runtimeconfig.dev.json
+C:\BSCS_2nd_Semester\OOP Programming\Business Project Dekstop\BusinessProject\obj\Debug\net10.0-windows\BusinessProject.Forms.CustomerLogInForm.resources

@@ -7,6 +7,9 @@
     <Compile Update="Forms\CustomerDashboardForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Forms\CustomerLogInForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Forms\CustomerSignInForm.cs">
       <SubType>Form</SubType>
     </Compile>

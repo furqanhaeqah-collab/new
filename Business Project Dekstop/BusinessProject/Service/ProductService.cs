@@ -50,5 +50,9 @@ namespace BusinessProject.Service
             }
             return false;
         }
+        public decimal GetProductPrice(string productId)
+        {
+            return _repositry.GetProductPrice(productId);
+        }
     }
 }
