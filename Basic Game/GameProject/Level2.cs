@@ -66,7 +66,7 @@ namespace GameProject
         }
         private void btn_Click(object sender, EventArgs e)
         {
-            GameOver form = new GameOver();
+            GameWin form = new GameWin();
             form.Show();
         }
         private void RespawnTimer_Tick(object sender, EventArgs e)
@@ -116,7 +116,7 @@ namespace GameProject
             CheckCollision();
             bullet.RemoveBullet(this);
         }
-        private void CheckCollision()
+        private async void CheckCollision()
         {
             for (int i = enemylist.Count - 1; i >= 0; i--)
             {
@@ -125,11 +125,15 @@ namespace GameProject
                 {
                     sfxPlayer.URL = "explosion.wav";
                     sfxPlayer.controls.play();
+                    PictureBox d = damage.ShowDamage2(this);
+                    this.Controls.Add(d);
+                    d.Location = e.Location;
+                    await Task.Delay(2000);
+                    this.Controls.Remove(d);
                     this.Controls.Remove(e);
                     enemylist.RemoveAt(i);
                     this.Controls.Remove(b);
                     count++;
-                    damage.ShowDamage(this);
                     break;
                 }
             }

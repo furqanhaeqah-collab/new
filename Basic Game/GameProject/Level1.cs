@@ -29,6 +29,7 @@ namespace GameProject
         bool isShowUp = false;
         bool isShowDown = false;
         int count = 0;
+        int icount = 0;
         public Level1()
         {
             InitializeComponent();
@@ -111,19 +112,29 @@ namespace GameProject
                 }
                 shootSound.Play();
             }
-            if (isHintsShown && count == 0)
+            if (isHintsShown && icount == 0)
             {
                 e1 = enemy.GetEnemyLevel1();
                 this.Controls.Add(e1);
-                count++;
+                icount++;
             }
             bullet.MoveBullets();
             if(b.Bounds.IntersectsWith(e1.Bounds))
             {
+                PictureBox d = damage.ShowDamage1(this);
+                d.Location = e1.Location;
+                this.Controls.Add(d);
+                await Task.Delay(2000);
+                this.Controls.Remove(d);
                 bullet.HitBullet(this);
                 enemy.RemoveEnemies(this);
-                damage.ShowDamage1(this);
                 sfxPlayer.controls.play();
+                count++;
+            }
+            if (count > 2)
+            {
+                GameWin form = new GameWin();
+                form.Show();
             }
             bullet.RemoveBullet(this);
         }

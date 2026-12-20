@@ -15,7 +15,7 @@ namespace GameProject
         {
             DamageList = new List<PictureBox>();
         }
-        public PictureBox ShowDamage(Level2 form)
+        public PictureBox ShowDamage2(Level2 form)
         {
             PictureBox Damage = new PictureBox();
             Damage.Image = Properties.Resources.playerShip1_damage3;

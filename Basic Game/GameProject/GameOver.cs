@@ -23,6 +23,12 @@ namespace GameProject
             form.Show();
         }
 
+        private void button1_Click(object sender, EventArgs e)
+        {
+            StartForm form = new StartForm();
+            form.Show();
+        }
+
         private void btnMedium_Click(object sender, EventArgs e)
         {
             Level2 form = new Level2();
@@ -32,12 +38,6 @@ namespace GameProject
         private void btnDificult_Click(object sender, EventArgs e)
         {
             Level3 form = new Level3();
-            form.Show();
-        }
-
-        private void button1_Click(object sender, EventArgs e)
-        {
-            StartForm form = new StartForm();
             form.Show();
         }
     }

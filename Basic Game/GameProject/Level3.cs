@@ -19,6 +19,7 @@ namespace GameProject
         WindowsMediaPlayer bgMusic;
         WindowsMediaPlayer sfxPlayer;
         WindowsMediaPlayer shootSound;
+        GameOver Form = new GameOver();
         Bullet bullet;
         Player1 player;
         Enemy enemy;
@@ -26,19 +27,23 @@ namespace GameProject
         PictureBox b;
         Damage damage;
         List<PictureBox> enemylist;
+        List<PictureBox> bulletlist;
         Timer respawnTimer;
         int count = 0;
         Random rnd = new Random();
-        int enemySize = 60, fallSpeed = 3;
+        int enemySize = 60;
+        int fallSpeed = 3;
         public Level3()
         {
-            InitializeComponent(); bullet = new Bullet();
+            InitializeComponent(); 
+            bullet = new Bullet();
             enemy = new Enemy();
             damage = new Damage();
             player = new Player1();
             e1 = new PictureBox();
             b = new PictureBox();
             enemylist = new List<PictureBox>();
+            bulletlist = new List<PictureBox>();
             respawnTimer = new Timer();
             bgMusic = new WindowsMediaPlayer();
             sfxPlayer = new WindowsMediaPlayer();
@@ -56,8 +61,8 @@ namespace GameProject
                 ship.Size = new Size(enemySize, enemySize);
                 ship.Location = new System.Drawing.Point(x, 0); 
                 ship.SizeMode = PictureBoxSizeMode.StretchImage;
-                ship.BackColor = Color.Red;                       
-                if (System.IO.File.Exists("enemy.png")) ship.Image = System.Drawing.Image.FromFile("enemy.png");
+                ship.BackColor = Color.Transparent;
+                ship.Image = Properties.Resources.enemyBlack4;
                 this.Controls.Add(ship);
                 ship.BringToFront();
                 enemylist.Add(ship);
@@ -78,7 +83,7 @@ namespace GameProject
         }
         private void btn_Click(object sender, EventArgs e)
         {
-            GameOver form = new GameOver();
+            GameWin form = new GameWin();
             form.Show();
         }
         private void RespawnTimer_Tick(object sender, EventArgs e)
@@ -138,23 +143,50 @@ namespace GameProject
             bullet.MoveBullets();
             MoveEnemies();
             CheckCollision();
+            CheckOver();
             bullet.RemoveBullet(this);
         }
-        private void CheckCollision()
+        private void CheckOver()
         {
             for (int i = enemylist.Count - 1; i >= 0; i--)
             {
                 PictureBox e = enemylist[i];
-                if (b.Bounds.IntersectsWith(e.Bounds))
+                if (player1.Bounds.IntersectsWith(e.Bounds))
                 {
                     sfxPlayer.URL = "explosion.wav";
                     sfxPlayer.controls.play();
                     this.Controls.Remove(e);
                     enemylist.RemoveAt(i);
-                    this.Controls.Remove(b);
-                    count++;
                     damage.ShowDamage3(this);
+                    Form.Show();
                     break;
+                }
+            }
+        }
+        private async void CheckCollision()
+        {
+            bulletlist = bullet.GetBullet();
+            for (int j = bulletlist.Count - 1; j >= 0; j--)
+            {
+                for (int i = enemylist.Count - 1; i >= 0; i--)
+                {
+                    PictureBox b = bulletlist[j];
+                    PictureBox e = enemylist[i];
+                    if (b.Bounds.IntersectsWith(e.Bounds))
+                    {
+                        sfxPlayer.URL = "explosion.wav";
+                        sfxPlayer.controls.play();
+                        PictureBox d = damage.ShowDamage3(this);
+                        this.Controls.Add(d);
+                        d.Location = e.Location;
+                        await Task.Delay(2000);
+                        this.Controls.Remove(d);
+                        this.Controls.Remove(e);
+                        enemylist.RemoveAt(i);
+                        this.Controls.Remove(b);
+                        count++;
+                        break;
+                    }
                 }
             }
         }

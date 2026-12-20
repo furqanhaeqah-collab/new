@@ -49,6 +49,10 @@ namespace GameProject
                 }
             }
         }
+        public List<PictureBox> GetBullet()
+        {
+            return Fire;
+        }
         public void HitBullet(Form Level1)
         {
             for (int i = Fire.Count - 1; i >= 0; i--)

@@ -95,3 +95,5 @@ C:\BSCS_2nd_Semester\OOP Programming\Basic Game\GameProject\obj\Debug\Interop.WM
 C:\BSCS_2nd_Semester\OOP Programming\Basic Game\GameProject\obj\Debug\GameProject.csproj.ResolveComReference.cache
 C:\BSCS_2nd_Semester\OOP Programming\Basic Game\GameProject\obj\Debug\GameProject.GameOver.resources
 C:\BSCS_2nd_Semester\OOP Programming\Basic Game\GameProject\obj\Debug\GameProject.Level3.resources
+C:\BSCS_2nd_Semester\OOP Programming\Basic Game\GameProject\obj\Debug\GameProject.StartForm.resources
+C:\BSCS_2nd_Semester\OOP Programming\Basic Game\GameProject\obj\Debug\GameProject.GameWin.resources
