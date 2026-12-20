@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|c:\\bscs_2nd_semester\\oop programming\\week 11\\week 11\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|c:\\bscs_2nd_semester\\oop programming\\week 11\\week 11\\example4\\consolelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|solutionrelative:example4\\consolelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|c:\\bscs_2nd_semester\\oop programming\\week 11\\week 11\\example4\\ilogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|solutionrelative:example4\\ilogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|c:\\bscs_2nd_semester\\oop programming\\week 11\\week 11\\example4\\fancylogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|solutionrelative:example4\\fancylogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|c:\\bscs_2nd_semester\\oop programming\\week 11\\week 11\\example3\\iprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|solutionrelative:example3\\iprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|c:\\bscs_2nd_semester\\oop programming\\week 11\\week 11\\example3\\iscanner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|solutionrelative:example3\\iscanner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|c:\\bscs_2nd_semester\\oop programming\\week 11\\week 11\\example3\\officeprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|solutionrelative:example3\\officeprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|c:\\bscs_2nd_semester\\oop programming\\week 11\\week 11\\example3\\multifunctiondevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|solutionrelative:example3\\multifunctiondevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwCwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:03:12.342Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FancyLogger.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example4\\FancyLogger.cs",
+              "RelativeDocumentMoniker": "Example4\\FancyLogger.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example4\\FancyLogger.cs",
+              "RelativeToolTip": "Example4\\FancyLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:27:58.832Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConsoleLogger.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example4\\ConsoleLogger.cs",
+              "RelativeDocumentMoniker": "Example4\\ConsoleLogger.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example4\\ConsoleLogger.cs",
+              "RelativeToolTip": "Example4\\ConsoleLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:27:32.618Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ILogger.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example4\\ILogger.cs",
+              "RelativeDocumentMoniker": "Example4\\ILogger.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example4\\ILogger.cs",
+              "RelativeToolTip": "Example4\\ILogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:27:21.911Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MultiFunctionDevice.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example3\\MultiFunctionDevice.cs",
+              "RelativeDocumentMoniker": "Example3\\MultiFunctionDevice.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example3\\MultiFunctionDevice.cs",
+              "RelativeToolTip": "Example3\\MultiFunctionDevice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:21:38.063Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OfficePrinter.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example3\\OfficePrinter.cs",
+              "RelativeDocumentMoniker": "Example3\\OfficePrinter.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example3\\OfficePrinter.cs",
+              "RelativeToolTip": "Example3\\OfficePrinter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:21:21.528Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IScanner.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example3\\IScanner.cs",
+              "RelativeDocumentMoniker": "Example3\\IScanner.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example3\\IScanner.cs",
+              "RelativeToolTip": "Example3\\IScanner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:21:04.611Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPrinter.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example3\\IPrinter.cs",
+              "RelativeDocumentMoniker": "Example3\\IPrinter.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example3\\IPrinter.cs",
+              "RelativeToolTip": "Example3\\IPrinter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:20:56.367Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|c:\\bscs_2nd_semester\\oop programming\\week 11\\week 11\\example5\\receptionist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|solutionrelative:example5\\receptionist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|c:\\bscs_2nd_semester\\oop programming\\week 11\\week 11\\example5\\iurdugreeter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|solutionrelative:example5\\iurdugreeter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|c:\\bscs_2nd_semester\\oop programming\\week 11\\week 11\\example5\\ienglishgreeter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|solutionrelative:example5\\ienglishgreeter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|c:\\bscs_2nd_semester\\oop programming\\week 11\\week 11\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{736E406D-C5E2-4D45-8263-552F5A0F4BF9}|Week 11.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwC4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:03:12.342Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Receptionist.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example5\\Receptionist.cs",
+              "RelativeDocumentMoniker": "Example5\\Receptionist.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example5\\Receptionist.cs",
+              "RelativeToolTip": "Example5\\Receptionist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:41:24.549Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IUrduGreeter.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example5\\IUrduGreeter.cs",
+              "RelativeDocumentMoniker": "Example5\\IUrduGreeter.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example5\\IUrduGreeter.cs",
+              "RelativeToolTip": "Example5\\IUrduGreeter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:40:38.233Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEnglishGreeter.cs",
+              "DocumentMoniker": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example5\\IEnglishGreeter.cs",
+              "RelativeDocumentMoniker": "Example5\\IEnglishGreeter.cs",
+              "ToolTip": "C:\\BSCS_2nd_Semester\\OOP Programming\\Week 11\\Week 11\\Example5\\IEnglishGreeter.cs",
+              "RelativeToolTip": "Example5\\IEnglishGreeter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:40:27.768Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
